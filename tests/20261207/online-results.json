@@ -1,0 +1,244 @@
+{
+  "submissions": [
+    {
+      "key": "202203A",
+      "record": "https://oj.shumeng.tech/record/6b1673cd57ed2bd36c1e3cde",
+      "posted_at": "2026-12-07T08:52:30.253Z",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "42cabbed64366e2c0eb6a3e42610647309a6927957b5c4d7f39799acb7dde355",
+      "source_file": "202203/A.cpp",
+      "submission_actor": "assistant"
+    },
+    {
+      "key": "202203B",
+      "record": "https://oj.shumeng.tech/record/6b16760b57ed2bd36c1e4792",
+      "posted_at": "2026-12-07T09:02:04.158Z",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "a7ea1c383084600f8a55b3fbfece938ef448cba1f28bd1492e50266a19d16eae",
+      "source_file": "202203/B.cpp",
+      "submission_actor": "assistant"
+    },
+    {
+      "key": "202203C",
+      "record": "https://oj.shumeng.tech/record/6b16769e57ed2bd36c1e4a1f",
+      "posted_at": "2026-12-07T09:04:31.070Z",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "cb0361f99cacaae8999e2102ed9b2205c391c4d51fa0fb0ffe6662dcc27d3c0c",
+      "source_file": "202203/C.cpp",
+      "submission_actor": "assistant"
+    },
+    {
+      "key": "202209A",
+      "record": "https://oj.shumeng.tech/record/6b16773f57ed2bd36c1e4da7",
+      "posted_at": "2026-12-07T09:07:11.914Z",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "50b2bac2604adc6ea699bf6ebf3310f0ac99956aec91ab2e9a3ed15f3eb51300",
+      "source_file": "202209/A.cpp",
+      "submission_actor": "assistant"
+    },
+    {
+      "key": "202209B",
+      "record": "https://oj.shumeng.tech/record/6b1677cb57ed2bd36c1e504c",
+      "posted_at": "2026-12-07T09:09:31.588Z",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "42b576e60bbceac98a1cdb23b5753c0a9db78c9555b72dc133af9f2f84d1ea9a",
+      "source_file": "202209/B.cpp",
+      "submission_actor": "assistant"
+    },
+    {
+      "key": "202209C",
+      "record": "https://oj.shumeng.tech/record/6b16783157ed2bd36c1e52a0",
+      "posted_at": "2026-12-07T09:11:13.811Z",
+      "score": 40,
+      "verdict": "Wrong Answer",
+      "source_sha256": "ad86a896779e72aa4b2d46c92e60e0dd054346cadab0bfd3cffd451f3882b6d4",
+      "source_file": "tests/20261207/history/202209C-first.cpp",
+      "submission_actor": "assistant"
+    },
+    {
+      "key": "202212A",
+      "record": "https://oj.shumeng.tech/record/6b16788c57ed2bd36c1e5450",
+      "posted_at": "2026-12-07T09:12:44.995Z",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "e92a80588d2950805c5b1dc805a820d78498bc9b638f75673ea683bbe5d63d85",
+      "source_file": "202212/A.cpp",
+      "submission_actor": "assistant"
+    },
+    {
+      "key": "202212B",
+      "record": "https://oj.shumeng.tech/record/6b16792b57ed2bd36c1e5738",
+      "posted_at": "2026-12-07T09:15:23.432Z",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "73a9ffb9be81236787b691786e3eda5e419819110aa83730e58bf57415d5825b",
+      "source_file": "202212/B.cpp",
+      "submission_actor": "assistant"
+    },
+    {
+      "key": "202212C",
+      "record": "https://oj.shumeng.tech/record/6b16797757ed2bd36c1e5904",
+      "posted_at": "2026-12-07T09:16:39.921Z",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "9b53e6197cd81307250f93fb36ee57090ebd7ad37d55ae4c1b9084fe0e373182",
+      "source_file": "202212/C.cpp",
+      "submission_actor": "assistant"
+    },
+    {
+      "key": "202203D",
+      "record": "https://oj.shumeng.tech/record/6b167a7757ed2bd36c1e5edb",
+      "posted_at": "2026-12-07T09:20:55.590Z",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "c7c1ed22168af093d5561a86731ed17355be650520c3b0df4db78b0b6588e85f",
+      "source_file": "202203/D.cpp",
+      "submission_actor": "assistant"
+    },
+    {
+      "key": "202203E",
+      "record": "https://oj.shumeng.tech/record/6b16824257ed2bd36c1e835b",
+      "posted_at": "2026-12-07T09:54:10.536Z",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "50395cef0e4e6beadb950e9ba8df2aafc71a8fb8aa575ea2b99e58658be29ef3",
+      "source_file": "202203/E.cpp",
+      "submission_actor": "assistant"
+    },
+    {
+      "key": "202209C",
+      "record": "https://oj.shumeng.tech/record/6b16829c57ed2bd36c1e8575",
+      "posted_at": "2026-12-07T09:55:40.604Z",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "d8e87f35fbd8ed238b38d295b1997e27aaa42eb5db4a6073d1e767872c124fca",
+      "source_file": "202209/C.cpp",
+      "submission_actor": "assistant"
+    },
+    {
+      "key": "202209D",
+      "record": "https://oj.shumeng.tech/record/6b1682eb57ed2bd36c1e86a6",
+      "posted_at": "2026-12-07T09:57:00.116Z",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "367f0bf04fd8d2dfbe2461bbf4f4e6ad708e560e778c8471191f5a4568130650",
+      "source_file": "202209/D.cpp",
+      "submission_actor": "assistant"
+    },
+    {
+      "key": "202209E",
+      "record": "https://oj.shumeng.tech/record/6b16834b57ed2bd36c1e880f",
+      "posted_at": "2026-12-07T09:58:35.598Z",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "dc14799c25c34946d967c96111a451207869de7bdc55b8255cc1320083587d4e",
+      "source_file": "202209/E.cpp",
+      "submission_actor": "assistant"
+    },
+    {
+      "key": "202212D",
+      "record": "https://oj.shumeng.tech/record/6b16844057ed2bd36c1e8d0b",
+      "posted_at": "2026-12-07T10:02:40.381Z",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "6fd556525dba737b4db5db5a16a0b045446eee3f7c2019191e015e06a9b70a70",
+      "source_file": "202212/D.cpp",
+      "submission_actor": "assistant"
+    },
+    {
+      "key": "202212E",
+      "record": "https://oj.shumeng.tech/record/6b16851757ed2bd36c1e9105",
+      "posted_at": "2026-12-07T10:06:16.219Z",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "d62b5aaf85e2c77f6caece8db9e8e939fd217661a80b5dab0d5501b940d111e3",
+      "source_file": "202212/E.cpp",
+      "submission_actor": "assistant"
+    },
+    {
+      "key": "202512D2",
+      "record": "https://oj.shumeng.tech/record/6b16857657ed2bd36c1e9246",
+      "posted_at": "2026-12-07T10:07:50.569Z",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "89943455df293db2b817d0b213711804cd8f2fd0464da93d0c45cfe81ca55c0a",
+      "source_file": "202512/D2.cpp",
+      "submission_actor": "assistant"
+    },
+    {
+      "key": "202603E2",
+      "record": "https://oj.shumeng.tech/record/6b1685f257ed2bd36c1e93d1",
+      "posted_at": "2026-12-07T10:09:54.603Z",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "700ebad26fd7c8c64204e16ac37f2e3f1690f694b04f880740e819758819ead4",
+      "source_file": "202603/E2.cpp",
+      "submission_actor": "assistant"
+    },
+    {
+      "key": "202605E2",
+      "record": "https://oj.shumeng.tech/record/6b16865757ed2bd36c1e9507",
+      "posted_at": "2026-12-07T10:11:36.302Z",
+      "score": 0,
+      "verdict": "Time Exceeded",
+      "source_sha256": "c4a5aa4c56bc991dea83f411f4b688536e1977c5cc1df08c0454cc7b1d442fba",
+      "source_file": "tests/20261207/history/202605E2-first.cpp",
+      "submission_actor": "assistant"
+    },
+    {
+      "key": "202605E3",
+      "record": "https://oj.shumeng.tech/record/6b1686f657ed2bd36c1e9835",
+      "posted_at": "2026-12-07T10:14:15.493Z",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "7ed91d1eeee041ed86e0c01d2daee9f137ae26c3be60b2d7bd084bf301ade219",
+      "source_file": "202605/E3.cpp",
+      "submission_actor": "assistant"
+    },
+    {
+      "key": "202605E2",
+      "record": "https://oj.shumeng.tech/record/6b16881557ed2bd36c1e9bd3",
+      "posted_at": "2026-12-07T10:19:01.885Z",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "b0af09012dcbed5a70c12f1a0f4b1ae79fece53dfe564dfffc661c828f3a5cfb",
+      "source_file": "202605/E2.cpp",
+      "submission_actor": "assistant"
+    }
+  ],
+  "user_verified": [
+    {
+      "key": "202109A",
+      "record": "https://oj.shumeng.tech/record/6b1670bc57ed2bd36c1e2e03",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "0f0643fb30b01f546b5c713ef4e29746d675cca7d03c2365068f49dfbbb6616d",
+      "submission_actor": "user",
+      "source_verification": "exact visible record source compared with current file"
+    },
+    {
+      "key": "202109B",
+      "record": "https://oj.shumeng.tech/record/6b1670d857ed2bd36c1e2ead",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "ebd926e838ef6bf5ce5dbd0389057e68d9ac29a15e6c8a8a1967de4668bf27e9",
+      "submission_actor": "user",
+      "source_verification": "exact visible record source compared with current file"
+    },
+    {
+      "key": "202109E",
+      "record": "https://oj.shumeng.tech/record/6b16710e57ed2bd36c1e2fc1",
+      "score": 100,
+      "verdict": "Accepted",
+      "source_sha256": "408ece0b2576d64719dfed3593b52b4c44aa09b885db792a88e3c97b276bbbfc",
+      "submission_actor": "user",
+      "source_verification": "exact visible record source compared with current file"
+    }
+  ],
+  "minimum_submission_interval_seconds": 76.489
+}

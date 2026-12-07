@@ -539,6 +539,9 @@ int main(){
 
 ## E. 旅游计划 - Easy Ver.
 
+[加强版：旅游计划 - Hard Ver.](E2.md) · [独立源码](E2.cpp)
+
+
 标签：`树链剖分` · `树状数组` · `随机化` · `在线查询`
 
 本地验证见 [VALIDATION.md](../tests/202603/VALIDATION.md)。

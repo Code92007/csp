@@ -320,6 +320,9 @@ int main(){
 
 ## D. C 形阵
 
+[加强版：C 形阵 - 加强版](D2.md) · [独立源码](D2.cpp)
+
+
 标签：`数论` · `线性筛` · `积性函数` · `容斥`
 
 本地验证见 [VALIDATION.md](../tests/202512/VALIDATION.md)。

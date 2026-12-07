@@ -3,10 +3,10 @@ title: "CSP 202109 五题题解"
 contest: "202109"
 contest_month: "2021-09"
 date: "2026-10-23"
-updated: "2026-11-25"
+updated: "2026-12-07"
 tags: ["CSP", "贪心", "前缀最大值", "差分", "阈值枚举", "模拟", "循环数组", "浮点数", "事件延迟", "概率DP", "状态压缩", "期望", "动态树", "LCT", "倍增", "历史版本"]
 status: "published"
-problems: [{"id": "A", "title": "数组推导", "tags": ["贪心", "前缀最大值"], "status": "implemented", "code": "A.cpp", "anchor": "problem-a", "validation": "重构版洛谷评测：100 分 Accepted（C++23/O2）。原版记录保留；本地验证见 VALIDATION.md。", "sources": [{"label": "公开题面存档", "url": "https://www.luogu.com.cn/problem/P16026"}], "luogu": {"record": "https://www.luogu.com.cn/record/311953528", "verdict": "Accepted", "score": 100, "source_sha256": "0f0643fb30b01f546b5c713ef4e29746d675cca7d03c2365068f49dfbbb6616d", "language": "C++23/O2", "submission_actor": "user", "status": "accepted"}, "oj": {"score": 100, "verdict": "Accepted", "record": "https://www.luogu.com.cn/record/311953528", "source_sha256": "0f0643fb30b01f546b5c713ef4e29746d675cca7d03c2365068f49dfbbb6616d", "language_id": "luogu.cpp23o2", "language": "C++23/O2", "status": "accepted", "observed_at": "2026-11-24T19:15:39.306Z", "platform": "luogu", "submission_actor": "user", "source_verification": "exact visible source SHA-256 match"}, "original_validation": "C++17 编译通过；2 个保存样例/回归用例通过；60 组独立随机对拍通过；洛谷民间数据 100 分 Accepted。", "luogu_before_refactor": {"status": "accepted", "score": 100, "record": "https://www.luogu.com.cn/record/305490510"}, "oj_before_refactor": {"status": "unavailable", "reason": "隐藏题，当前账号无权查看"}}, {"id": "B", "title": "非零段划分", "tags": ["差分", "阈值枚举"], "status": "implemented", "code": "B.cpp", "anchor": "problem-b", "validation": "重构版洛谷评测：100 分 Accepted（C++23/O2）。原版记录保留；本地验证见 VALIDATION.md。", "sources": [{"label": "公开题面存档", "url": "https://www.luogu.com.cn/problem/P16027"}], "luogu": {"record": "https://www.luogu.com.cn/record/311953529", "verdict": "Accepted", "score": 100, "source_sha256": "ebd926e838ef6bf5ce5dbd0389057e68d9ac29a15e6c8a8a1967de4668bf27e9", "language": "C++23/O2", "submission_actor": "user", "status": "accepted"}, "oj": {"score": 100, "verdict": "Accepted", "record": "https://www.luogu.com.cn/record/311953529", "source_sha256": "ebd926e838ef6bf5ce5dbd0389057e68d9ac29a15e6c8a8a1967de4668bf27e9", "language_id": "luogu.cpp23o2", "language": "C++23/O2", "status": "accepted", "observed_at": "2026-11-24T19:14:15.945Z", "platform": "luogu", "submission_actor": "user", "source_verification": "exact visible source SHA-256 match"}, "original_validation": "C++17 编译通过；4 个保存样例/回归用例通过；150 组独立随机对拍通过；洛谷民间数据 100 分 Accepted。", "luogu_before_refactor": {"status": "accepted", "score": 100, "record": "https://www.luogu.com.cn/record/305490539"}, "oj_before_refactor": {"status": "unavailable", "reason": "隐藏题，当前账号无权查看"}}, {"id": "C", "title": "脉冲神经网络", "tags": ["模拟", "循环数组", "浮点数", "事件延迟"], "status": "implemented", "code": "C.cpp", "anchor": "problem-c", "validation": "重构版评测：100 分 Accepted（C++20/O2）。原版记录保留；本地验证见 VALIDATION.md。", "sources": [{"label": "公开题面存档", "url": "https://www.luogu.com.cn/problem/P16028"}], "luogu": {"status": "accepted", "score": 100, "record": "https://www.luogu.com.cn/record/305490605"}, "oj": {"score": 100.0, "verdict": "Accepted", "record": "https://oj.shumeng.tech/record/6b058795e5d1fced2e456787", "source_sha256": "3a600da8f273ec2ba089c53b2c334a2e4d89cbd6554e49fbfa2501601bf5bc81", "language_id": "cc.cc20o2", "language": "C++20/O2", "status": "accepted", "observed_at": "2026-11-24T12:50:02.338320+00:00"}, "original_validation": "C++17 编译通过；2 个保存样例/回归用例通过；80 组独立随机对拍通过；洛谷民间数据 100 分 Accepted。", "oj_before_refactor": {"status": "unavailable", "reason": "隐藏题，当前账号无权查看"}}, {"id": "D", "title": "收集卡牌", "tags": ["概率DP", "状态压缩", "期望"], "status": "implemented", "code": "D.cpp", "anchor": "problem-d", "validation": "重构版评测：100 分 Accepted（C++20/O2）。原版记录保留；本地验证见 VALIDATION.md。", "sources": [{"label": "曙梦 OJ 原题（可提交）", "url": "https://oj.shumeng.tech/p/CSP202109D"}, {"label": "公开题面存档", "url": "https://www.luogu.com.cn/problem/P16029"}], "oj": {"score": 100.0, "verdict": "Accepted", "record": "https://oj.shumeng.tech/record/6b0587fbe5d1fced2e4568c7", "source_sha256": "3a8c7d9f84fb8b9d91f1567ed36a0f36d35070f9261811c33a7765604f522b6e", "language_id": "cc.cc20o2", "language": "C++20/O2", "status": "accepted", "observed_at": "2026-11-24T12:51:19.692764+00:00"}, "luogu": {"status": "accepted", "score": 100, "verdict": "Accepted", "record": "https://www.luogu.com.cn/record/305945496", "source_sha256": "d0054cc4dee11a8f6a87b53aa508d7c4dff26aeb6418407984f5a70260c5dbdc"}, "original_validation": "C++17 编译通过；2 个保存样例/回归用例通过；80 组独立随机对拍通过；曙梦 OJ 100 分 Accepted；洛谷民间数据 100 分 Accepted（民间复刻评测）。", "oj_before_refactor": {"status": "accepted", "score": 100, "record": "https://oj.shumeng.tech/record/6adce96fa67df0b81749c194"}}, {"id": "E", "title": "箱根山岳险天下", "tags": ["动态树", "LCT", "倍增", "历史版本"], "status": "implemented", "code": "E.cpp", "anchor": "problem-e", "validation": "重构版洛谷评测：100 分 Accepted（C++23/O2）。原版记录保留；本地验证见 VALIDATION.md。", "sources": [{"label": "公开题面与样例", "url": "https://www.luogu.com.cn/problem/P16030"}], "luogu": {"record": "https://www.luogu.com.cn/record/311953527", "verdict": "Accepted", "score": 100, "source_sha256": "408ece0b2576d64719dfed3593b52b4c44aa09b885db792a88e3c97b276bbbfc", "language": "C++23/O2", "submission_actor": "user", "status": "accepted"}, "oj": {"score": 100, "verdict": "Accepted", "record": "https://www.luogu.com.cn/record/311953527", "source_sha256": "408ece0b2576d64719dfed3593b52b4c44aa09b885db792a88e3c97b276bbbfc", "language_id": "luogu.cpp23o2", "language": "C++23/O2", "status": "accepted", "observed_at": "2026-11-24T19:16:06.967Z", "platform": "luogu", "submission_actor": "user", "source_verification": "exact visible source SHA-256 match"}, "original_validation": "C++17 编译通过；2 个保存样例/回归用例通过；80 组独立随机对拍通过；洛谷民间数据 100 分 Accepted。", "luogu_before_refactor": {"status": "accepted", "score": 100, "record": "https://www.luogu.com.cn/record/305490619"}, "oj_before_refactor": {"status": "unavailable", "reason": "隐藏题，当前账号无权查看"}}]
+problems: [{"id": "A", "title": "数组推导", "tags": ["贪心", "前缀最大值"], "status": "implemented", "code": "A.cpp", "anchor": "problem-a", "validation": "曙梦 OJ 100 分 Accepted；本地验证与源码对应关系见验证页。", "sources": [{"label": "公开题面存档", "url": "https://www.luogu.com.cn/problem/P16026"}, {"label": "曙梦 OJ 题面", "url": "https://oj.shumeng.tech/p/CSP202109A"}], "luogu": {"record": "https://www.luogu.com.cn/record/311953528", "verdict": "Accepted", "score": 100, "source_sha256": "0f0643fb30b01f546b5c713ef4e29746d675cca7d03c2365068f49dfbbb6616d", "language": "C++23/O2", "submission_actor": "user", "status": "accepted"}, "oj": {"key": "202109A", "record": "https://oj.shumeng.tech/record/6b1670bc57ed2bd36c1e2e03", "score": 100, "verdict": "Accepted", "source_sha256": "0f0643fb30b01f546b5c713ef4e29746d675cca7d03c2365068f49dfbbb6616d", "submission_actor": "user", "source_verification": "exact visible record source compared with current file", "status": "accepted", "language": "C++20/O2", "language_id": "cc.cc20o2", "platform": "shumeng", "observed_at": "2026-12-07"}, "original_validation": "C++17 编译通过；2 个保存样例/回归用例通过；60 组独立随机对拍通过；洛谷民间数据 100 分 Accepted。", "luogu_before_refactor": {"status": "accepted", "score": 100, "record": "https://www.luogu.com.cn/record/305490510"}, "oj_before_refactor": {"status": "unavailable", "reason": "隐藏题，当前账号无权查看"}, "oj_before_20261207": {"score": 100, "verdict": "Accepted", "record": "https://www.luogu.com.cn/record/311953528", "source_sha256": "0f0643fb30b01f546b5c713ef4e29746d675cca7d03c2365068f49dfbbb6616d", "language_id": "luogu.cpp23o2", "language": "C++23/O2", "status": "accepted", "observed_at": "2026-11-24T19:15:39.306Z", "platform": "luogu", "submission_actor": "user", "source_verification": "exact visible source SHA-256 match"}}, {"id": "B", "title": "非零段划分", "tags": ["差分", "阈值枚举"], "status": "implemented", "code": "B.cpp", "anchor": "problem-b", "validation": "曙梦 OJ 100 分 Accepted；本地验证与源码对应关系见验证页。", "sources": [{"label": "公开题面存档", "url": "https://www.luogu.com.cn/problem/P16027"}, {"label": "曙梦 OJ 题面", "url": "https://oj.shumeng.tech/p/CSP202109B"}], "luogu": {"record": "https://www.luogu.com.cn/record/311953529", "verdict": "Accepted", "score": 100, "source_sha256": "ebd926e838ef6bf5ce5dbd0389057e68d9ac29a15e6c8a8a1967de4668bf27e9", "language": "C++23/O2", "submission_actor": "user", "status": "accepted"}, "oj": {"key": "202109B", "record": "https://oj.shumeng.tech/record/6b1670d857ed2bd36c1e2ead", "score": 100, "verdict": "Accepted", "source_sha256": "ebd926e838ef6bf5ce5dbd0389057e68d9ac29a15e6c8a8a1967de4668bf27e9", "submission_actor": "user", "source_verification": "exact visible record source compared with current file", "status": "accepted", "language": "C++20/O2", "language_id": "cc.cc20o2", "platform": "shumeng", "observed_at": "2026-12-07"}, "original_validation": "C++17 编译通过；4 个保存样例/回归用例通过；150 组独立随机对拍通过；洛谷民间数据 100 分 Accepted。", "luogu_before_refactor": {"status": "accepted", "score": 100, "record": "https://www.luogu.com.cn/record/305490539"}, "oj_before_refactor": {"status": "unavailable", "reason": "隐藏题，当前账号无权查看"}, "oj_before_20261207": {"score": 100, "verdict": "Accepted", "record": "https://www.luogu.com.cn/record/311953529", "source_sha256": "ebd926e838ef6bf5ce5dbd0389057e68d9ac29a15e6c8a8a1967de4668bf27e9", "language_id": "luogu.cpp23o2", "language": "C++23/O2", "status": "accepted", "observed_at": "2026-11-24T19:14:15.945Z", "platform": "luogu", "submission_actor": "user", "source_verification": "exact visible source SHA-256 match"}}, {"id": "C", "title": "脉冲神经网络", "tags": ["模拟", "循环数组", "浮点数", "事件延迟"], "status": "implemented", "code": "C.cpp", "anchor": "problem-c", "validation": "重构版评测：100 分 Accepted（C++20/O2）。原版记录保留；本地验证见 VALIDATION.md。", "sources": [{"label": "公开题面存档", "url": "https://www.luogu.com.cn/problem/P16028"}], "luogu": {"status": "accepted", "score": 100, "record": "https://www.luogu.com.cn/record/305490605"}, "oj": {"score": 100.0, "verdict": "Accepted", "record": "https://oj.shumeng.tech/record/6b058795e5d1fced2e456787", "source_sha256": "3a600da8f273ec2ba089c53b2c334a2e4d89cbd6554e49fbfa2501601bf5bc81", "language_id": "cc.cc20o2", "language": "C++20/O2", "status": "accepted", "observed_at": "2026-11-24T12:50:02.338320+00:00"}, "original_validation": "C++17 编译通过；2 个保存样例/回归用例通过；80 组独立随机对拍通过；洛谷民间数据 100 分 Accepted。", "oj_before_refactor": {"status": "unavailable", "reason": "隐藏题，当前账号无权查看"}}, {"id": "D", "title": "收集卡牌", "tags": ["概率DP", "状态压缩", "期望"], "status": "implemented", "code": "D.cpp", "anchor": "problem-d", "validation": "重构版评测：100 分 Accepted（C++20/O2）。原版记录保留；本地验证见 VALIDATION.md。", "sources": [{"label": "曙梦 OJ 原题（可提交）", "url": "https://oj.shumeng.tech/p/CSP202109D"}, {"label": "公开题面存档", "url": "https://www.luogu.com.cn/problem/P16029"}], "oj": {"score": 100.0, "verdict": "Accepted", "record": "https://oj.shumeng.tech/record/6b0587fbe5d1fced2e4568c7", "source_sha256": "3a8c7d9f84fb8b9d91f1567ed36a0f36d35070f9261811c33a7765604f522b6e", "language_id": "cc.cc20o2", "language": "C++20/O2", "status": "accepted", "observed_at": "2026-11-24T12:51:19.692764+00:00"}, "luogu": {"status": "accepted", "score": 100, "verdict": "Accepted", "record": "https://www.luogu.com.cn/record/305945496", "source_sha256": "d0054cc4dee11a8f6a87b53aa508d7c4dff26aeb6418407984f5a70260c5dbdc"}, "original_validation": "C++17 编译通过；2 个保存样例/回归用例通过；80 组独立随机对拍通过；曙梦 OJ 100 分 Accepted；洛谷民间数据 100 分 Accepted（民间复刻评测）。", "oj_before_refactor": {"status": "accepted", "score": 100, "record": "https://oj.shumeng.tech/record/6adce96fa67df0b81749c194"}}, {"id": "E", "title": "箱根山岳险天下", "tags": ["动态树", "LCT", "倍增", "历史版本"], "status": "implemented", "code": "E.cpp", "anchor": "problem-e", "validation": "曙梦 OJ 100 分 Accepted；本地验证与源码对应关系见验证页。", "sources": [{"label": "公开题面与样例", "url": "https://www.luogu.com.cn/problem/P16030"}, {"label": "曙梦 OJ 题面", "url": "https://oj.shumeng.tech/p/CSP202109E"}], "luogu": {"record": "https://www.luogu.com.cn/record/311953527", "verdict": "Accepted", "score": 100, "source_sha256": "408ece0b2576d64719dfed3593b52b4c44aa09b885db792a88e3c97b276bbbfc", "language": "C++23/O2", "submission_actor": "user", "status": "accepted"}, "oj": {"key": "202109E", "record": "https://oj.shumeng.tech/record/6b16710e57ed2bd36c1e2fc1", "score": 100, "verdict": "Accepted", "source_sha256": "408ece0b2576d64719dfed3593b52b4c44aa09b885db792a88e3c97b276bbbfc", "submission_actor": "user", "source_verification": "exact visible record source compared with current file", "status": "accepted", "language": "C++20/O2", "language_id": "cc.cc20o2", "platform": "shumeng", "observed_at": "2026-12-07"}, "original_validation": "C++17 编译通过；2 个保存样例/回归用例通过；80 组独立随机对拍通过；洛谷民间数据 100 分 Accepted。", "luogu_before_refactor": {"status": "accepted", "score": 100, "record": "https://www.luogu.com.cn/record/305490619"}, "oj_before_refactor": {"status": "unavailable", "reason": "隐藏题，当前账号无权查看"}, "oj_before_20261207": {"score": 100, "verdict": "Accepted", "record": "https://www.luogu.com.cn/record/311953527", "source_sha256": "408ece0b2576d64719dfed3593b52b4c44aa09b885db792a88e3c97b276bbbfc", "language_id": "luogu.cpp23o2", "language": "C++23/O2", "status": "accepted", "observed_at": "2026-11-24T19:16:06.967Z", "platform": "luogu", "submission_actor": "user", "source_verification": "exact visible source SHA-256 match"}}]
 ---
 
 # CSP 202109 五题题解
@@ -20,15 +20,12 @@ problems: [{"id": "A", "title": "数组推导", "tags": ["贪心", "前缀最大
 
 标签：`贪心` · `前缀最大值`
 
-本地验证：45 个不同输入在优化版与 UBSan 版均通过。[验证记录](../tests/202109/VALIDATION.md)。。
+本地验证：45 个不同输入在优化版与 UBSan 版均通过。[验证记录](../tests/202109/VALIDATION.md)。
 
-原版验证：**已实现**。C++17 编译通过；2 个保存样例/回归用例通过；60 组独立随机对拍通过；[洛谷民间数据 100 分 Accepted](https://www.luogu.com.cn/record/305490510)。
 
 <!-- refactor-online:A:start -->
 
-重构版洛谷评测：100 分 Accepted（C++23/O2） [真实记录](https://www.luogu.com.cn/record/311953528)。
-
-用户手动提交；已核对记录中的源码与本页重构版逐字一致。该结果来自洛谷民间数据。曙梦 OJ 仍因隐藏题权限不足未提交。
+当前源码曙梦 OJ 评测：100 分 Accepted（C++20/O2） [真实记录](https://oj.shumeng.tech/record/6b1670bc57ed2bd36c1e2e03)。用户提交，已逐字核对源码；历史记录见 [验证页](../tests/20261207/VALIDATION.md)。
 
 <!-- refactor-online:A:end -->
 
@@ -77,15 +74,12 @@ int main(){
 
 标签：`差分` · `阈值枚举`
 
-本地验证：155 个不同输入在优化版与 UBSan 版均通过。[验证记录](../tests/202109/VALIDATION.md)。。
+本地验证：155 个不同输入在优化版与 UBSan 版均通过。[验证记录](../tests/202109/VALIDATION.md)。
 
-原版验证：**已实现**。C++17 编译通过；4 个保存样例/回归用例通过；150 组独立随机对拍通过；[洛谷民间数据 100 分 Accepted](https://www.luogu.com.cn/record/305490539)。
 
 <!-- refactor-online:B:start -->
 
-重构版洛谷评测：100 分 Accepted（C++23/O2） [真实记录](https://www.luogu.com.cn/record/311953529)。
-
-用户手动提交；已核对记录中的源码与本页重构版逐字一致。该结果来自洛谷民间数据。曙梦 OJ 仍因隐藏题权限不足未提交。
+当前源码曙梦 OJ 评测：100 分 Accepted（C++20/O2） [真实记录](https://oj.shumeng.tech/record/6b1670d857ed2bd36c1e2ead)。用户提交，已逐字核对源码；历史记录见 [验证页](../tests/20261207/VALIDATION.md)。
 
 <!-- refactor-online:B:end -->
 
@@ -139,7 +133,7 @@ int main(){
 
 标签：`模拟` · `循环数组` · `浮点数` · `事件延迟`
 
-本地验证：83 个不同输入在优化版与 UBSan 版均通过。[验证记录](../tests/202109/VALIDATION.md)。。
+本地验证：83 个不同输入在优化版与 UBSan 版均通过。[验证记录](../tests/202109/VALIDATION.md)。
 
 原版验证：**已实现**。C++17 编译通过；2 个保存样例/回归用例通过；80 组独立随机对拍通过；[洛谷民间数据 100 分 Accepted](https://www.luogu.com.cn/record/305490605)。
 
@@ -258,7 +252,7 @@ int main(){
 
 标签：`概率DP` · `状态压缩` · `期望`
 
-本地验证：77 个不同输入在优化版与 UBSan 版均通过。[验证记录](../tests/202109/VALIDATION.md)。。
+本地验证：77 个不同输入在优化版与 UBSan 版均通过。[验证记录](../tests/202109/VALIDATION.md)。
 
 原版评测：[记录](https://oj.shumeng.tech/record/6adce96fa67df0b81749c194)。
 
@@ -340,15 +334,12 @@ int main(){
 
 标签：`动态树` · `LCT` · `倍增` · `历史版本`
 
-本地验证：83 个不同输入在优化版与 UBSan 版均通过。[验证记录](../tests/202109/VALIDATION.md)。。
+本地验证：83 个不同输入在优化版与 UBSan 版均通过。[验证记录](../tests/202109/VALIDATION.md)。
 
-原版验证：**已实现**。C++17 编译通过；2 个保存样例/回归用例通过；80 组独立随机对拍通过；[洛谷民间数据 100 分 Accepted](https://www.luogu.com.cn/record/305490619)。
 
 <!-- refactor-online:E:start -->
 
-重构版洛谷评测：100 分 Accepted（C++23/O2） [真实记录](https://www.luogu.com.cn/record/311953527)。
-
-用户手动提交；已核对记录中的源码与本页重构版逐字一致。该结果来自洛谷民间数据。曙梦 OJ 仍因隐藏题权限不足未提交。
+当前源码曙梦 OJ 评测：100 分 Accepted（C++20/O2） [真实记录](https://oj.shumeng.tech/record/6b16710e57ed2bd36c1e2fc1)。用户提交，已逐字核对源码；历史记录见 [验证页](../tests/20261207/VALIDATION.md)。
 
 <!-- refactor-online:E:end -->
 

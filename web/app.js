@@ -117,7 +117,9 @@ function filtersChanged(){
   params.q=$('#query').value.trim();params.year=$('#year').value;params.status=$('#status').value;
   const hash=url(route.pathname,params);history.replaceState(null,'',hash);route=new URL('https://csp.local'+hash.slice(1));renderResults();
 }
-function hero(title,description){const s=data.stats,verified=data.articles.flatMap(article=>article.problems).filter(verifiedFullScore).length;return `<section class="hero"><div><div class="eyebrow">THE CSP NOTEBOOK / 200+</div><h1>${title}</h1><p class="desc">${description}</p><p class="hero-note">按场次从新到旧整理 · 每天 2–3 小时 · 先稳住前两题</p></div><div class="hero-stats"><div class="stat"><strong>${s.contests}</strong><span>年月题组</span></div><div class="stat"><strong>${s.complete_contests}</strong><span>完整场次文章</span></div><div class="stat"><strong>${s.implemented}</strong><span>已实现题目</span></div><div class="stat"><strong>${s.problems-s.implemented}</strong><span>待补全题目</span></div><div class="stat"><strong>${verified}</strong><span>已验证满分题目</span></div><div class="stat"><strong>${s.problems-verified}</strong><span>未验证或未满分</span></div></div></section>`;}
+function allProblems(){return data.articles.flatMap(a=>a.problems).concat(data.extras||[]);}
+function problemUrl(a,p){return p.extra?url('/extra/'+p.key):url('/contest/'+a.contest,{problem:p.id});}
+function hero(title,description){const s=data.stats,verified=allProblems().filter(verifiedFullScore).length;return `<section class="hero"><div><div class="eyebrow">THE CSP NOTEBOOK / 200+</div><h1>${title}</h1><p class="desc">${description}</p><p class="hero-note">按场次从新到旧整理 · 每天 2–3 小时 · 先稳住前两题</p></div><div class="hero-stats"><div class="stat"><strong>${s.contests}</strong><span>年月题组</span></div><div class="stat"><strong>${s.complete_contests}</strong><span>完整场次文章</span></div><div class="stat"><strong>${s.implemented}</strong><span>已实现题目</span></div><div class="stat"><strong>${s.problems-s.implemented}</strong><span>待补全题目</span></div><div class="stat"><strong>${verified}</strong><span>已验证满分题目</span></div><div class="stat"><strong>${s.problems-verified}</strong><span>未验证或未满分</span></div></div></section>`;}
 function sidebar(mode){
   const tags=Object.entries(data.tags).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'zh-CN'));
   const years=[...new Set(data.articles.map(a=>a.contest.slice(0,4)))];
@@ -138,15 +140,15 @@ function renderResults(){
   const filterArticle=a=>(!year||a.contest.startsWith(year));
   const filterProblem=(problem,a)=>(!selected||problem.tags.includes(selected))&&(!q||[a.contest,problem.id,problem.title,...problem.tags].join(' ').toLowerCase().includes(q))&&(!state||(state==='implemented'?problem.status==='implemented':problem.status!=='implemented'));
   let results;
-  if(problemMode)results=data.articles.filter(filterArticle).flatMap(a=>a.problems.filter(problem=>filterProblem(problem,a)).map(problem=>({a,problem})));
+  if(problemMode)results=data.articles.flatMap(a=>a.problems.map(problem=>({a,problem}))).concat((data.extras||[]).map(problem=>({a:{contest:problem.contest},problem}))).filter(({a,problem})=>filterArticle(a)&&filterProblem(problem,a)).sort((x,y)=>y.a.contest.localeCompare(x.a.contest)||x.problem.id.localeCompare(y.problem.id));
   else results=data.articles.filter(a=>filterArticle(a)&&(!selected||a.tags.includes(selected))&&(!q||a.search.includes(q))&&(!state||(state==='implemented'?a.ready===5:a.ready<5)));
   const heading=`<div class="result-heading"><span>${selected?'标签「'+esc(selected)+'」 · ':''}${results.length} ${problemMode?'道题目':'个题组'}</span><span class="rule"></span><span>新 → 旧</span>${q||year||selected||state?`<a class="clear" href="${url(route.pathname)}">清除筛选</a>`:''}</div>`;
   if(!results.length){$('#results').innerHTML=heading+'<div class="empty"><strong>没有找到相关内容</strong>试试其他标签、年份，或清除筛选。</div>';return;}
-  $('#results').innerHTML=heading+(problemMode?`<div class="problem-list">${results.map(({a,problem})=>`<article class="problem-row"><div class="problem-id">${a.contest}<br>${problem.id} / 100</div><div><div class="problem-heading"><a class="question-link" href="${url('/contest/'+a.contest,{problem:problem.id})}">${esc(problem.title)}</a>${ojBadge(problem)}<span class="question-state">${status(problem)}</span></div><div class="tags">${problem.tags.map(t=>tag(t)).join('')}</div></div></article>`).join('')}</div>`:`<div class="post-list">${results.map(a=>`<article class="post-card"><div class="date-stamp"><strong>${a.contest.slice(4)}</strong><small>${a.contest.slice(0,4)}</small></div><div><div class="post-meta"><span>${a.contest==='201312'?'第 0 次练习题组':'CSP 认证题组'}</span><span>·</span><span class="badge${a.ready===5?' ready':''}">${a.ready===5?'五题已实现':'草稿 '+a.ready+'/5'}</span></div><h2><a href="${url('/contest/'+a.contest)}">${a.contest.slice(0,4)} 年 ${Number(a.contest.slice(4))} 月 · 五题题解</a></h2><div class="problem-preview">${a.problems.map(p=>`<a href="${url('/contest/'+a.contest,{problem:p.id})}"><b>${p.id}</b>${esc(p.title)}</a>`).join('')}</div><div class="tags">${a.tags.filter(t=>t!=='CSP').slice(0,7).map(t=>tag(t)).join('')}${a.tags.length>8?`<a class="tag" href="${url('/contest/'+a.contest)}">+${a.tags.length-8}</a>`:''}</div></div></article>`).join('')}</div>`);
+  $('#results').innerHTML=heading+(problemMode?`<div class="problem-list">${results.map(({a,problem})=>`<article class="problem-row"><div class="problem-id">${a.contest}<br>${problem.id} / 100</div><div><div class="problem-heading"><a class="question-link" href="${problemUrl(a,problem)}">${esc(problem.title)}</a>${ojBadge(problem)}<span class="question-state">${status(problem)}</span></div><div class="tags">${problem.tags.map(t=>tag(t)).join('')}</div></div></article>`).join('')}</div>`:`<div class="post-list">${results.map(a=>`<article class="post-card"><div class="date-stamp"><strong>${a.contest.slice(4)}</strong><small>${a.contest.slice(0,4)}</small></div><div><div class="post-meta"><span>${a.contest==='201312'?'第 0 次练习题组':'CSP 认证题组'}</span><span>·</span><span class="badge${a.ready===5?' ready':''}">${a.ready===5?'五题已实现':'草稿 '+a.ready+'/5'}</span></div><h2><a href="${url('/contest/'+a.contest)}">${a.contest.slice(0,4)} 年 ${Number(a.contest.slice(4))} 月 · 五题题解</a></h2><div class="problem-preview">${a.problems.map(p=>`<a href="${url('/contest/'+a.contest,{problem:p.id})}"><b>${p.id}</b>${esc(p.title)}</a>`).join('')}</div><div class="tags">${a.tags.filter(t=>t!=='CSP').slice(0,7).map(t=>tag(t)).join('')}${a.tags.length>8?`<a class="tag" href="${url('/contest/'+a.contest)}">+${a.tags.length-8}</a>`:''}</div></div></article>`).join('')}</div>`);
 }
 function tagMap(){
   const entries=Object.entries(data.tags).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'zh-CN'));
-  $('#main').innerHTML=hero('知识点，是另一种目录。','点一个标签，找到不同场次中使用相同方法的题目。每篇文章保留完整的一场五题，也为每道题单独标记算法。')+`<div class="result-heading" style="margin-top:24px"><span>${entries.length} 个标签 · 按题解使用的算法分类</span><span class="rule"></span></div><section class="tag-grid">${entries.map(([t,n])=>{const problems=data.articles.flatMap(a=>a.problems).filter(p=>p.tags.includes(t));const ready=problems.filter(p=>p.status==='implemented').length;return `<article class="tag-tile">${tag(t)}<p><strong>${problems.length}</strong>道题 · ${n} 个题组<br>${ready} 道已实现</p></article>`;}).join('')}</section>`;
+  $('#main').innerHTML=hero('知识点，是另一种目录。','点一个标签，找到不同场次中使用相同方法的题目。每篇文章保留完整的一场五题，也为每道题单独标记算法。')+`<div class="result-heading" style="margin-top:24px"><span>${entries.length} 个标签 · 按题解使用的算法分类</span><span class="rule"></span></div><section class="tag-grid">${entries.map(([t,n])=>{const problems=allProblems().filter(p=>p.tags.includes(t));const ready=problems.filter(p=>p.status==='implemented').length;return `<article class="tag-tile">${tag(t)}<p><strong>${problems.length}</strong>道题 · ${n} 篇题解<br>${ready} 道已实现</p></article>`;}).join('')}</section>`;
 }
 function markdown(source){
   const math=[];
@@ -196,7 +198,8 @@ function enhanceArticle(container,contest){
     if(/^https?:\/\//.test(href)){a.target='_blank';a.rel='noopener noreferrer';}
     else if(href==='../README.md')a.href='#/contests';
     else if(/^\.\.\/\d{6}\/README\.md(?:#problem-[a-e])?$/.test(href)){const match=href.match(/(\d{6})\/README\.md(?:#problem-([a-e]))?/);a.href=url('/contest/'+match[1],{problem:match[2]?.toUpperCase()});}
-    else if(contest&&/^[A-E]\.cpp$/.test(href)){a.href='content/'+contest+'/'+href;a.download=href;}
+    else if(contest&&/^[A-E][2-9]\.md$/.test(href))a.href=url('/extra/'+contest+href.slice(0,-3));
+    else if(contest&&/^[A-E][2-9]?\.cpp$/.test(href)){a.href='content/'+contest+'/'+href;a.download=href;}
     else if(contest&&/^\.\.\/tests\/[A-Za-z0-9_./-]+$/.test(href)){a.href='content/'+href.slice(3);a.download=href.split('/').pop();}
     else if(/^#problem-[a-e]$/.test(href))a.href=url('/contest/'+contest,{problem:href.slice(-1).toUpperCase()});
   }
@@ -217,6 +220,13 @@ function showArticle(contest){
   const container=$('#article');container.innerHTML=markdown(a.body);enhanceArticle(container,contest);
   const problem=route.searchParams.get('problem');if(/^[A-E]$/.test(problem||''))requestAnimationFrame(()=>$('#problem-'+problem.toLowerCase(),container)?.scrollIntoView({behavior:'instant',block:'start'}));
 }
+function showExtra(key){
+  const p=(data.extras||[]).find(p=>p.key===key);
+  if(!p){$('#main').innerHTML='<div class="empty">尚未收录这个加强版</div>';return;}
+  document.title=p.title+' · CSP 手记';
+  $('#main').innerHTML=`<header class="article-head"><div class="breadcrumbs"><a href="#/contests">全部场次</a> / <a href="${url('/contest/'+p.contest)}">${p.contest}</a> / ${p.id}</div><div class="post-meta"><span class="badge ready">独立版本</span><span>更新于 ${p.updated}</span>${ojBadge(p)}</div><h1>${esc(p.title)}</h1><div class="tags">${p.tags.map(t=>tag(t)).join('')}</div><div class="article-actions"><a href="content/${p.path}" download>下载 Markdown ↓</a><a href="content/${p.contest}/${p.code}" download>下载 C++ ↓</a></div></header><div class="article-layout"><article class="article-body" id="article"></article></div>`;
+  const container=$('#article');container.innerHTML=markdown(p.body);enhanceArticle(container,p.contest);
+}
 async function showPlan(token){
   document.title='备考计划 · CSP 手记';
   $('#main').innerHTML='<header class="article-head"><div class="breadcrumbs"><a href="#/contests">全部场次</a> / 备考计划</div><h1>每天 2–3 小时，如何安排。</h1><div class="article-actions"><a href="study-plan.md" download>下载计划 Markdown ↓</a></div></header><div class="article-layout"><article class="article-body" id="article">正在读取…</article></div>';
@@ -228,7 +238,8 @@ async function render(){
   document.title='CSP 手记 · 场次与算法';
   const active=route.pathname==='/tags'?'tags':route.pathname==='/problems'?'problems':'contests';
   for(const a of document.querySelectorAll('[data-nav]')){a.classList.toggle('active',a.dataset.nav===active);if(a.dataset.nav===active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
-  if(route.pathname.startsWith('/contest/'))showArticle(route.pathname.split('/')[2]);
+  if(route.pathname.startsWith('/extra/'))showExtra(route.pathname.split('/')[2]);
+  else if(route.pathname.startsWith('/contest/'))showArticle(route.pathname.split('/')[2]);
   else if(route.pathname==='/tags')tagMap();
   else if(route.pathname==='/plan')await showPlan(token);
   else {if(!['/contests','/problems'].includes(route.pathname))route.pathname='/contests';listing(route.pathname);}

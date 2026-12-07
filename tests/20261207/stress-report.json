@@ -1,0 +1,38 @@
+[
+  {
+    "key": "202512D2",
+    "case": "cshape-1e10",
+    "seconds": 0.295,
+    "input_bytes": 14
+  },
+  {
+    "key": "202212E",
+    "case": "network-large",
+    "seconds": 1.639,
+    "input_bytes": 3933416
+  },
+  {
+    "key": "202605E2",
+    "case": "gather-million-chain",
+    "seconds": 1.05,
+    "input_bytes": 13777786
+  },
+  {
+    "key": "202605E2",
+    "case": "gather-million-star",
+    "seconds": 0.185,
+    "input_bytes": 11888894
+  },
+  {
+    "key": "202605E2",
+    "case": "gather-million-random",
+    "seconds": 0.61,
+    "input_bytes": 13777099
+  },
+  {
+    "key": "202603E2",
+    "case": "tourism-chain-large",
+    "seconds": 2.321,
+    "input_bytes": 3933752
+  }
+]

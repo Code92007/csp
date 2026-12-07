@@ -59,10 +59,28 @@ def code_blocks(article):
         raise ValueError(f'{article["contest"]}: missing a problem section')
     return found
 
+def extras():
+    result=[]
+    for path in sorted(ROOT.glob('[0-9]'*6+'/[A-E][2-9].md'),reverse=True):
+        text=path.read_text(encoding='utf-8')
+        header,body=text[4:].split('\n---\n',1)
+        meta={k:json.loads(v) for k,v in (line.split(':',1) for line in header.splitlines() if line.strip())}
+        if meta['key']!=path.parent.name+path.stem or meta['code']!=path.stem+'.cpp':
+            raise ValueError(f'{path}: invalid extra identity')
+        matches=re.findall(r'^```cpp\n(.*?)^```\s*$',body,flags=re.M|re.S)
+        if len(matches)!=1:raise ValueError(f'{path}: expected exactly one cpp block')
+        meta.update(body=body.lstrip(),path=path.relative_to(ROOT).as_posix(),extra=True)
+        result.append(meta)
+    return result
+
+
 def problem_items():
     for article in articles():
         for p in article['problems']:
             yield dict(p, date=article['contest'], letter=p['id'], code_file=article['contest']+'/'+p['code'], article_file=article['path'])
+
+    for p in extras():
+        yield dict(p,date=p['contest'],letter=p['id'],code_file=p['contest']+'/'+p['code'],article_file=p['path'])
 
 if __name__ == '__main__':
     import argparse
@@ -78,4 +96,11 @@ if __name__ == '__main__':
             elif not target.exists() or target.read_text(encoding='utf-8').rstrip()!=code.rstrip():
                 raise SystemExit(f'{target}: differs from Markdown; run make sync after editing the article')
             total+=1
+    for extra in extras():
+        code=re.search(r'^```cpp\n(.*?)^```\s*$',extra['body'],flags=re.M|re.S)[1].rstrip()+'\n'
+        target=ROOT/extra['contest']/extra['code']
+        if args.sync:target.write_text(code,encoding='utf-8')
+        elif not target.exists() or target.read_text(encoding='utf-8')!=code:
+            raise SystemExit(f'{target}: differs from Markdown')
+        total+=1
     print(('已同步' if args.sync else '已核对')+f' {total} 份 CPP 与 Markdown。')
