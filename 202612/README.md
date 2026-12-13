@@ -3,7 +3,7 @@ title: "CSP 202612 五题题解"
 contest: "202612"
 contest_month: "2026-12"
 date: "2026-12-13"
-updated: "2026-12-13"
+updated: "2026-12-14"
 tags: ["CSP", "模拟", "中位数", "线性插值", "前缀和", "二分答案", "调和级数", "字符串", "位运算", "精度", "树", "并查集", "可撤销并查集", "离线", "数论", "单调栈", "有序集合", "线段树", "历史和"]
 status: "published"
 problems: [{"id": "A", "title": "四分位数", "tags": ["模拟", "中位数", "线性插值"], "status": "implemented", "code": "A.cpp", "anchor": "problem-a", "validation": "ShumengOJ 暂无本场题目；已本地自测，尚无在线评测记录。", "sources": [], "oj": {"status": "unavailable", "observed_at": "2026-12-13", "note": "用户确认 ShumengOJ 暂无本场题目；未提交，未宣称在线 AC。"}}, {"id": "B", "title": "来电排班", "tags": ["前缀和", "二分答案", "调和级数"], "status": "implemented", "code": "B.cpp", "anchor": "problem-b", "validation": "ShumengOJ 暂无本场题目；已本地自测，尚无在线评测记录。", "sources": [], "oj": {"status": "unavailable", "observed_at": "2026-12-13", "note": "用户确认 ShumengOJ 暂无本场题目；未提交，未宣称在线 AC。"}}, {"id": "C", "title": "浮点解析", "tags": ["字符串", "位运算", "模拟", "精度"], "status": "implemented", "code": "C.cpp", "anchor": "problem-c", "validation": "ShumengOJ 暂无本场题目；已本地自测，尚无在线评测记录。", "sources": [], "oj": {"status": "unavailable", "observed_at": "2026-12-13", "note": "用户确认 ShumengOJ 暂无本场题目；未提交，未宣称在线 AC。"}}, {"id": "D", "title": "星际虫洞", "tags": ["树", "并查集", "可撤销并查集", "离线"], "status": "implemented", "code": "D.cpp", "anchor": "problem-d", "validation": "递归版与非递归版均已本地验证；递归版百万点长链测试预留 128 MiB 调用栈；ShumengOJ 暂无本场题目。", "sources": [], "oj": {"status": "unavailable", "observed_at": "2026-12-13", "note": "用户确认 ShumengOJ 暂无本场题目；未提交，未宣称在线 AC。"}}, {"id": "E", "title": "最小公倍数", "tags": ["数论", "单调栈", "有序集合", "线段树", "历史和", "离线"], "status": "implemented", "code": "E.cpp", "anchor": "problem-e", "validation": "ShumengOJ 暂无本场题目；已本地自测，尚无在线评测记录。", "sources": [], "oj": {"status": "unavailable", "observed_at": "2026-12-13", "note": "用户确认 ShumengOJ 暂无本场题目；未提交，未宣称在线 AC。"}}]
@@ -98,7 +98,7 @@ int main(){
 
 标签：`前缀和` · `二分答案` · `调和级数`
 
-本版验证：已通过 C++17 编译、PDF 样例、长度不超过 7 的全部 01 串校验、220 组随机对拍及 20 万长度边界检查。
+本版验证：已通过 C++17 编译、PDF 样例、1,792 组穷举、220 组随机对拍及四组 20 万长度边界检查。
 
 在线评测：ShumengOJ 暂无本场题目，尚无在线评测记录。
 
@@ -124,7 +124,9 @@ $$s_{\min(i+p,n)}-s_i.$$
 
 **二分最后一个可行的接听长度**
 
-固定 $m$ 后，$p$ 增大只会扩大接听区间，所以总次数单调不减。合法的 $p$ 构成一段前缀，可以在 $[0,m]$ 上二分最后一个可行值。这里 $p=0$ 是方便二分的哨兵，不是实际排班方案。
+固定 $m$ 后，$p$ 增大只会扩大接听区间，所以总次数单调不减。合法的 $p$ 构成一段前缀，在闭区间 $[1,m]$ 上二分最后一个可行值，令 `res=0` 表示暂未找到合法方案。
+
+每次取 `mid=(l+r)/2`。若可行，记录 `res=mid`，再令 `l=mid+1` 继续尝试更大的值；否则令 `r=mid-1`。循环条件为 `l<=r`，结束后 `res` 就是最后一个可行的接听长度；没有可行值时仍为 0。
 
 若最后一个可行值为 $p$，这个周期恰好贡献 $p$ 种方案。枚举所有 $m$ 后相加。答案最多为 $n(n+1)/2$，需要使用 `ll`。
 
@@ -167,13 +169,13 @@ int main(){
     }
     ll ans=0;
     for(int m=1;m<=n;++m){
-        int l=0,r=m;
-        while(l<r){
-            int mid=(l+r+1)/2;
-            if(check(mid,m))l=mid;
+        int l=1,r=m,res=0;
+        while(l<=r){
+            int mid=(l+r)/2;
+            if(check(mid,m))res=mid,l=mid+1;
             else r=mid-1;
         }
-        ans+=l;
+        ans+=res;
     }
     printf("%lld\n",ans);
     return 0;

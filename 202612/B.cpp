@@ -19,13 +19,13 @@ int main(){
     }
     ll ans=0;
     for(int m=1;m<=n;++m){
-        int l=0,r=m;
-        while(l<r){
-            int mid=(l+r+1)/2;
-            if(check(mid,m))l=mid;
+        int l=1,r=m,res=0;
+        while(l<=r){
+            int mid=(l+r)/2;
+            if(check(mid,m))res=mid,l=mid+1;
             else r=mid-1;
         }
-        ans+=l;
+        ans+=res;
     }
     printf("%lld\n",ans);
     return 0;

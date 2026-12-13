@@ -18,7 +18,15 @@
 
 E 追加四组 n=4000、每组 15,000 个询问的独立全数对基准，覆盖正序、逆序、随机、奇偶分段排列，以及每个前缀和随机区间，共 60,000 次询问完全一致。该基准直接枚举新右端点与此前每个数的最小公倍数，不使用候选压缩、单调栈、常值段或历史线段树。
 
-可复现脚本和报告：[verify.py](verify.py)、[report.json](report.json)、[oracle-e.cpp](oracle-e.cpp)、[medium.py](medium.py)、[medium-report.json](medium-report.json)。`report.json` 记录首版五份源码的 SHA-256；其中 D 的首版现在原样保留为 `202612/D2.cpp`，递归版的后续验证见下文，避免混用不同版本的记录。
+可复现脚本和报告：[verify.py](verify.py)、[report.json](report.json)、[oracle-e.cpp](oracle-e.cpp)、[medium.py](medium.py)、[medium-report.json](medium-report.json)。`report.json` 记录首版五份源码的 SHA-256；其中 D 的首版现在原样保留为 `202612/D2.cpp`，B 的二分写法调整及 D 递归版的后续验证见下文，避免混用不同版本的记录。
+
+## B 的整数二分写法更新（2026-12-14）
+
+当前 B 采用闭区间 `while(l<=r)`，初始化 `l=1,r=m,res=0`。可行时记录 `res=mid`，再向右搜索；不可行时缩小右边界，最后累加 `res`。
+
+使用 C++17/O2 编译，无新增警告。PDF 样例、长度 1–7 的全部 01 串与所有合法阈值组合共 1,792 组穷举、220 组随机枚举对拍均通过；另通过四组 n=200000 的全零、全一且全部可行、全一且全部不可行、仅首时刻来电的闭式答案校验。四组构造用时为 0.015–0.025 秒。
+
+复现：先执行 `CXX=g++-16 make build SESSION=202612 PROBLEM=B`，再运行 [b-binary-style.py](b-binary-style.py)。当前源码 SHA-256 与各项结果见 [b-binary-style-report.json](b-binary-style-report.json)，这些结果均为本地验证。
 
 ## D 的递归版与非递归版
 

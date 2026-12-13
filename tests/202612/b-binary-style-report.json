@@ -1,0 +1,37 @@
+{
+  "seed": 20261214,
+  "counts": {
+    "samples": 1,
+    "exhaustive": 1792,
+    "random": 220,
+    "stress": 4
+  },
+  "source_sha256": "9a67ea15a6f8e7436956180d67a6f5e7bc6ae0514c98784208819b0d504fefa9",
+  "large_runs": [
+    {
+      "case": "zero",
+      "n": 200000,
+      "seconds": 0.024,
+      "answer": 20000100000
+    },
+    {
+      "case": "one-all",
+      "n": 200000,
+      "seconds": 0.0248,
+      "answer": 20000100000
+    },
+    {
+      "case": "one-none",
+      "n": 200000,
+      "seconds": 0.0154,
+      "answer": 0
+    },
+    {
+      "case": "first-call",
+      "n": 200000,
+      "seconds": 0.0149,
+      "answer": 0
+    }
+  ],
+  "online_status": "unavailable; local validation only"
+}
