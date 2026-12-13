@@ -6,7 +6,7 @@ date: "2026-12-13"
 updated: "2026-12-13"
 tags: ["CSP", "模拟", "中位数", "线性插值", "前缀和", "二分答案", "调和级数", "字符串", "位运算", "精度", "树", "并查集", "可撤销并查集", "离线", "数论", "单调栈", "有序集合", "线段树", "历史和"]
 status: "published"
-problems: [{"id": "A", "title": "四分位数", "tags": ["模拟", "中位数", "线性插值"], "status": "implemented", "code": "A.cpp", "anchor": "problem-a", "validation": "ShumengOJ 暂无本场题目；已本地自测，尚无在线评测记录。", "sources": [], "oj": {"status": "unavailable", "observed_at": "2026-12-13", "note": "用户确认 ShumengOJ 暂无本场题目；未提交，未宣称在线 AC。"}}, {"id": "B", "title": "来电排班", "tags": ["前缀和", "二分答案", "调和级数"], "status": "implemented", "code": "B.cpp", "anchor": "problem-b", "validation": "ShumengOJ 暂无本场题目；已本地自测，尚无在线评测记录。", "sources": [], "oj": {"status": "unavailable", "observed_at": "2026-12-13", "note": "用户确认 ShumengOJ 暂无本场题目；未提交，未宣称在线 AC。"}}, {"id": "C", "title": "浮点解析", "tags": ["字符串", "位运算", "模拟", "精度"], "status": "implemented", "code": "C.cpp", "anchor": "problem-c", "validation": "ShumengOJ 暂无本场题目；已本地自测，尚无在线评测记录。", "sources": [], "oj": {"status": "unavailable", "observed_at": "2026-12-13", "note": "用户确认 ShumengOJ 暂无本场题目；未提交，未宣称在线 AC。"}}, {"id": "D", "title": "星际虫洞", "tags": ["树", "并查集", "可撤销并查集", "离线"], "status": "implemented", "code": "D.cpp", "anchor": "problem-d", "validation": "ShumengOJ 暂无本场题目；已本地自测，尚无在线评测记录。", "sources": [], "oj": {"status": "unavailable", "observed_at": "2026-12-13", "note": "用户确认 ShumengOJ 暂无本场题目；未提交，未宣称在线 AC。"}}, {"id": "E", "title": "最小公倍数", "tags": ["数论", "单调栈", "有序集合", "线段树", "历史和", "离线"], "status": "implemented", "code": "E.cpp", "anchor": "problem-e", "validation": "ShumengOJ 暂无本场题目；已本地自测，尚无在线评测记录。", "sources": [], "oj": {"status": "unavailable", "observed_at": "2026-12-13", "note": "用户确认 ShumengOJ 暂无本场题目；未提交，未宣称在线 AC。"}}]
+problems: [{"id": "A", "title": "四分位数", "tags": ["模拟", "中位数", "线性插值"], "status": "implemented", "code": "A.cpp", "anchor": "problem-a", "validation": "ShumengOJ 暂无本场题目；已本地自测，尚无在线评测记录。", "sources": [], "oj": {"status": "unavailable", "observed_at": "2026-12-13", "note": "用户确认 ShumengOJ 暂无本场题目；未提交，未宣称在线 AC。"}}, {"id": "B", "title": "来电排班", "tags": ["前缀和", "二分答案", "调和级数"], "status": "implemented", "code": "B.cpp", "anchor": "problem-b", "validation": "ShumengOJ 暂无本场题目；已本地自测，尚无在线评测记录。", "sources": [], "oj": {"status": "unavailable", "observed_at": "2026-12-13", "note": "用户确认 ShumengOJ 暂无本场题目；未提交，未宣称在线 AC。"}}, {"id": "C", "title": "浮点解析", "tags": ["字符串", "位运算", "模拟", "精度"], "status": "implemented", "code": "C.cpp", "anchor": "problem-c", "validation": "ShumengOJ 暂无本场题目；已本地自测，尚无在线评测记录。", "sources": [], "oj": {"status": "unavailable", "observed_at": "2026-12-13", "note": "用户确认 ShumengOJ 暂无本场题目；未提交，未宣称在线 AC。"}}, {"id": "D", "title": "星际虫洞", "tags": ["树", "并查集", "可撤销并查集", "离线"], "status": "implemented", "code": "D.cpp", "anchor": "problem-d", "validation": "递归版与非递归版均已本地验证；递归版百万点长链测试预留 128 MiB 调用栈；ShumengOJ 暂无本场题目。", "sources": [], "oj": {"status": "unavailable", "observed_at": "2026-12-13", "note": "用户确认 ShumengOJ 暂无本场题目；未提交，未宣称在线 AC。"}}, {"id": "E", "title": "最小公倍数", "tags": ["数论", "单调栈", "有序集合", "线段树", "历史和", "离线"], "status": "implemented", "code": "E.cpp", "anchor": "problem-e", "validation": "ShumengOJ 暂无本场题目；已本地自测，尚无在线评测记录。", "sources": [], "oj": {"status": "unavailable", "observed_at": "2026-12-13", "note": "用户确认 ShumengOJ 暂无本场题目；未提交，未宣称在线 AC。"}}]
 ---
 # CSP 202612 五题题解
 
@@ -305,7 +305,7 @@ int main(){
 
 标签：`树` · `并查集` · `可撤销并查集` · `离线`
 
-本版验证：已通过 C++17 编译、PDF 样例、1,000 组传递闭包对拍和百万点长链、回滚、星形树检查。
+本版验证：两版均通过 C++17 编译、PDF 样例、1,000 组独立对拍及百万点构造；递归版预留 128 MiB 栈。
 
 在线评测：ShumengOJ 暂无本场题目，尚无在线评测记录。
 
@@ -354,7 +354,13 @@ $$(c_u+c_v)s_u-c_us_u-c_vs_v=c_v(s_u-s_v).$$
 
 按块大小合并，查找时不压缩路径，树高为 $O(\log n)$。临时合并只记录被挂接的根和另一个根原先的最高点；撤销时逆序拆开，同时恢复块大小与最高点。永久合并不入栈，每层开始时栈都为空。
 
-原树的父亲、深度与子树大小采用迭代遍历计算，避免百万点长链上的递归栈问题。虫洞按权限分桶，无需排序。
+原树的父亲、深度与子树大小在一次 DFS 中计算。进入节点时设置父亲与深度，子节点返回后累加子树大小，并将当前子树大小计入初始答案。虫洞按权限分桶，无需排序。
+
+**递归版与非递归版**
+
+下面给出递归版：树上 DFS 用递归组织，并查集查找也用递归，但仍不进行路径压缩，以便撤销合并。递归 DFS 的最大深度等于树高；百万点长链需要为运行环境提供足够的调用栈。
+
+[非递归版](D2.md)使用顺序数组遍历整棵树，再按逆序计算子树大小，并用循环查找并查集代表元。两版的路径收缩、临时合并与撤销完全相同，时间复杂度一致。
 
 **正确性**
 
@@ -366,7 +372,7 @@ $$(c_u+c_v)s_u-c_us_u-c_vs_v=c_v(s_u-s_v).$$
 
 ### 代码
 
-独立源码：[D.cpp](D.cpp)
+递归版源码：[D.cpp](D.cpp) · [非递归版源码](D2.cpp) · [非递归版讲解](D2.md)
 
 ```cpp
 #include<bits/stdc++.h>
@@ -374,7 +380,7 @@ using namespace std;
 typedef long long ll;
 typedef pair<int,int> P;
 const int N=1e6+10,M=2e6+10;
-int n,m,head[N],cnt,pa[N],dep[N],sz[N],q[N],ha[N],hb[N];
+int n,m,head[N],cnt,pa[N],dep[N],sz[N],ha[N],hb[N];
 ll ans;
 struct edge{
     int v,nxt;
@@ -386,6 +392,18 @@ void add(int u,int v){
     e[++cnt]={v,head[u]};
     head[u]=cnt;
 }
+void dfs(int u,int f){
+    pa[u]=f;
+    sz[u]=1;
+    for(int i=head[u];i;i=e[i].nxt){
+        int v=e[i].v;
+        if(v==f)continue;
+        dep[v]=dep[u]+1;
+        dfs(v,u);
+        sz[u]+=sz[v];
+    }
+    ans+=sz[u];
+}
 struct DSU{
     int fa[N],sz[N],rt[N],top;
     P st[N];
@@ -396,10 +414,7 @@ struct DSU{
         }
     }
     int find(int x){
-        while(fa[x]!=x){
-            x=fa[x];
-        }
-        return x;
+        return fa[x]==x?x:find(fa[x]);
     }
     void merge(int x,int y,bool save){
         x=find(x),y=find(y);
@@ -433,24 +448,7 @@ int main(){
         scanf("%d%d",&u,&v);
         add(u,v),add(v,u);
     }
-    q[1]=1;
-    int tail=1;
-    for(int i=1;i<=tail;++i){
-        int u=q[i];
-        sz[u]=1;
-        for(int j=head[u];j;j=e[j].nxt){
-            int v=e[j].v;
-            if(v==pa[u])continue;
-            pa[v]=u;
-            dep[v]=dep[u]+1;
-            q[++tail]=v;
-        }
-    }
-    for(int i=n;i;--i){
-        int u=q[i];
-        sz[pa[u]]+=sz[u];
-        ans+=sz[u];
-    }
+    dfs(1,0);
     for(int i=1;i<=m;++i){
         char t;
         int u,v,l;

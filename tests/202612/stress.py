@@ -5,10 +5,11 @@ ROOT=Path(__file__).resolve().parents[2];TMP=ROOT/'.build/202612';rng=random.Ran
 def run(c,name,s,w=None):
  path=TMP/(c+'-'+name+'.in');path.write_text(s)
  before=time.monotonic()
- with path.open() as f:p=subprocess.run([str(TMP/c)],stdin=f,text=True,capture_output=True,check=True,timeout=60)
+ exe='D2' if c=='D' else c
+ with path.open() as f:p=subprocess.run([str(TMP/exe)],stdin=f,text=True,capture_output=True,check=True,timeout=60)
  elapsed=time.monotonic()-before
  if w is not None:assert p.stdout.split()==list(map(str,w)),(c,name,p.stdout[:300],w[:300])
- report.append(dict(problem=c,case=name,seconds=round(elapsed,4),input_sha256=hashlib.sha256(s.encode()).hexdigest(),output_sha256=hashlib.sha256(p.stdout.encode()).hexdigest(),checked=w is not None))
+ report.append(dict(problem=c,source=exe,case=name,seconds=round(elapsed,4),input_sha256=hashlib.sha256(s.encode()).hexdigest(),output_sha256=hashlib.sha256(p.stdout.encode()).hexdigest(),checked=w is not None))
  print(report[-1],flush=True)
 n=200000
 run('B','zero',f'{n} 0\n'+'0'*n+'\n',[n*(n+1)//2])

@@ -3,7 +3,7 @@ using namespace std;
 typedef long long ll;
 typedef pair<int,int> P;
 const int N=1e6+10,M=2e6+10;
-int n,m,head[N],cnt,pa[N],dep[N],sz[N],q[N],ha[N],hb[N];
+int n,m,head[N],cnt,pa[N],dep[N],sz[N],ha[N],hb[N];
 ll ans;
 struct edge{
     int v,nxt;
@@ -15,6 +15,18 @@ void add(int u,int v){
     e[++cnt]={v,head[u]};
     head[u]=cnt;
 }
+void dfs(int u,int f){
+    pa[u]=f;
+    sz[u]=1;
+    for(int i=head[u];i;i=e[i].nxt){
+        int v=e[i].v;
+        if(v==f)continue;
+        dep[v]=dep[u]+1;
+        dfs(v,u);
+        sz[u]+=sz[v];
+    }
+    ans+=sz[u];
+}
 struct DSU{
     int fa[N],sz[N],rt[N],top;
     P st[N];
@@ -25,10 +37,7 @@ struct DSU{
         }
     }
     int find(int x){
-        while(fa[x]!=x){
-            x=fa[x];
-        }
-        return x;
+        return fa[x]==x?x:find(fa[x]);
     }
     void merge(int x,int y,bool save){
         x=find(x),y=find(y);
@@ -62,24 +71,7 @@ int main(){
         scanf("%d%d",&u,&v);
         add(u,v),add(v,u);
     }
-    q[1]=1;
-    int tail=1;
-    for(int i=1;i<=tail;++i){
-        int u=q[i];
-        sz[u]=1;
-        for(int j=head[u];j;j=e[j].nxt){
-            int v=e[j].v;
-            if(v==pa[u])continue;
-            pa[v]=u;
-            dep[v]=dep[u]+1;
-            q[++tail]=v;
-        }
-    }
-    for(int i=n;i;--i){
-        int u=q[i];
-        sz[pa[u]]+=sz[u];
-        ans+=sz[u];
-    }
+    dfs(1,0);
     for(int i=1;i<=m;++i){
         char t;
         int u,v,l;

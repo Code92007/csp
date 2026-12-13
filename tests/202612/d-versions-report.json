@@ -1,0 +1,129 @@
+{
+  "seed": 20261216,
+  "platform": "macOS-26.3.1-arm64-arm-64bit",
+  "random_closure_cases_per_version": 1000,
+  "sample_cases_per_version": 1,
+  "expiration_regressions_per_version": 1,
+  "recursive_stack_reserved_bytes": 134217728,
+  "default_shell_stack_limits_bytes": [
+    8372224,
+    67092480
+  ],
+  "default_stack_million_chain_probe": {
+    "returncode": -11,
+    "passed": false
+  },
+  "sources": {
+    "D": {
+      "compile": [
+        "/opt/homebrew/bin/g++-16",
+        "-std=c++17",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "-Wl,-stack_size,0x8000000",
+        "/Users/yzm007/Documents/CSP45/csp44-site/202612/D.cpp",
+        "-o",
+        "/Users/yzm007/Documents/CSP45/csp44-site/.build/202612/D-versions"
+      ],
+      "source_sha256": "417395eca159327ee46a5ab123e1b7da264cf6258f4ffac514faee53db150c96"
+    },
+    "D2": {
+      "compile": [
+        "/opt/homebrew/bin/g++-16",
+        "-std=c++17",
+        "-O2",
+        "-Wall",
+        "-Wextra",
+        "/Users/yzm007/Documents/CSP45/csp44-site/202612/D2.cpp",
+        "-o",
+        "/Users/yzm007/Documents/CSP45/csp44-site/.build/202612/D2-versions"
+      ],
+      "source_sha256": "6686bca5db5028fc80cc63c3581790755afdd57be3f0a515b5e37448aa24f824"
+    }
+  },
+  "large_runs": [
+    {
+      "source": "D",
+      "case": "chain-permanent",
+      "n": 1000000,
+      "m": 1000000,
+      "seconds": 0.2562,
+      "outputs_checked": 1000001,
+      "output_sha256": "f3c172edb3539cb221256b56457c9ac160ad67dd5949258ee5edb4eb898b4d06",
+      "max_rss_bytes": 170262528
+    },
+    {
+      "source": "D2",
+      "case": "chain-permanent",
+      "n": 1000000,
+      "m": 1000000,
+      "seconds": 0.2461,
+      "outputs_checked": 1000001,
+      "output_sha256": "f3c172edb3539cb221256b56457c9ac160ad67dd5949258ee5edb4eb898b4d06",
+      "max_rss_bytes": 78315520
+    },
+    {
+      "source": "D",
+      "case": "chain-rollback",
+      "n": 1000000,
+      "m": 1000000,
+      "seconds": 0.2375,
+      "outputs_checked": 1000001,
+      "output_sha256": "043c4003eed3f7166f8b9e403e53bb2f727d5180b5b0edd7a34f882ea63e2bb0",
+      "max_rss_bytes": 170262528
+    },
+    {
+      "source": "D2",
+      "case": "chain-rollback",
+      "n": 1000000,
+      "m": 1000000,
+      "seconds": 0.2243,
+      "outputs_checked": 1000001,
+      "output_sha256": "043c4003eed3f7166f8b9e403e53bb2f727d5180b5b0edd7a34f882ea63e2bb0",
+      "max_rss_bytes": 78315520
+    },
+    {
+      "source": "D",
+      "case": "star",
+      "n": 1000000,
+      "m": 1000000,
+      "seconds": 0.2033,
+      "outputs_checked": 1000001,
+      "output_sha256": "bbc4f28e5f9e5020b3a4eb2ca9edd8fed096e73e4a1b803eecb1bd793eb08a24",
+      "max_rss_bytes": 74317824
+    },
+    {
+      "source": "D2",
+      "case": "star",
+      "n": 1000000,
+      "m": 1000000,
+      "seconds": 0.2028,
+      "outputs_checked": 1000001,
+      "output_sha256": "bbc4f28e5f9e5020b3a4eb2ca9edd8fed096e73e4a1b803eecb1bd793eb08a24",
+      "max_rss_bytes": 78315520
+    },
+    {
+      "source": "D",
+      "case": "balanced-rollback",
+      "n": 1000000,
+      "m": 1000000,
+      "seconds": 0.2261,
+      "outputs_checked": 1000001,
+      "output_sha256": "4827e0e7f40e0f45cc24b1324254793b9612ba5d60d20baea9d267dd2b93f531",
+      "max_rss_bytes": 74317824
+    },
+    {
+      "source": "D2",
+      "case": "balanced-rollback",
+      "n": 1000000,
+      "m": 1000000,
+      "seconds": 0.2227,
+      "outputs_checked": 1000001,
+      "output_sha256": "4827e0e7f40e0f45cc24b1324254793b9612ba5d60d20baea9d267dd2b93f531",
+      "max_rss_bytes": 78331904
+    }
+  ],
+  "max_child_rss_including_compiler_bytes": 234242048,
+  "online_judge_status": "unavailable; local checks only"
+}

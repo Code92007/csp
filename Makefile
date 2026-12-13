@@ -2,7 +2,7 @@ PYTHON ?= python3
 SESSION ?= 202609
 PROBLEM ?= A
 PORT ?= 8765
-.PHONY: list build run check sync site serve random random-fifth random-fourth random-third random-second random-first random-gather stress-gather random-44 stress-44 index
+.PHONY: list build run check sync site serve random random-fifth random-fourth random-third random-second random-first random-gather stress-gather random-44 stress-44 check-44-d index
 list:
 	$(PYTHON) tools/project.py list
 build:
@@ -49,3 +49,6 @@ random-44:
 
 stress-44:
 	$(PYTHON) tests/202612/stress.py
+
+check-44-d:
+	$(PYTHON) tests/202612/d-versions.py
