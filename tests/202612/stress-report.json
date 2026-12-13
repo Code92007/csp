@@ -1,0 +1,90 @@
+{
+  "seed": 20261214,
+  "runs": [
+    {
+      "problem": "B",
+      "case": "zero",
+      "seconds": 0.0227,
+      "input_sha256": "ce6911f1d0dd45a13e26f67e3f3c8a5c0af2fa4d272f5e389c51d7a05b3d0f41",
+      "output_sha256": "80318278668a65584b64df8779e86dd61957427ab38d04b4138cfd41ad19aeb6",
+      "checked": true
+    },
+    {
+      "problem": "B",
+      "case": "one",
+      "seconds": 0.0249,
+      "input_sha256": "4887d7a6b342cb7861fc69ca44a0338efd89be5b782d65047b19622405d33120",
+      "output_sha256": "80318278668a65584b64df8779e86dd61957427ab38d04b4138cfd41ad19aeb6",
+      "checked": true
+    },
+    {
+      "problem": "B",
+      "case": "alternating",
+      "seconds": 0.0281,
+      "input_sha256": "b6f1b40d0fdd9ee822f0d030a9a5842ab50be442d2b8a3d8448605c5fb44e30b",
+      "output_sha256": "306f0f0bac9ce2d6c2ddc0645b196312d0ea20aed905725d210279be7ce5a245",
+      "checked": false
+    },
+    {
+      "problem": "D",
+      "case": "chain-permanent",
+      "seconds": 0.2368,
+      "input_sha256": "20fdd92853f12bac2b73c8bc2fb4f1ba36dbb92d9fea5b887ee1f4e48cea05d6",
+      "output_sha256": "f3c172edb3539cb221256b56457c9ac160ad67dd5949258ee5edb4eb898b4d06",
+      "checked": true
+    },
+    {
+      "problem": "D",
+      "case": "chain-rollback",
+      "seconds": 0.227,
+      "input_sha256": "3f9402ee705499c17c38d01aa208a38846879c95c4bd3647acd6075c4e46b150",
+      "output_sha256": "043c4003eed3f7166f8b9e403e53bb2f727d5180b5b0edd7a34f882ea63e2bb0",
+      "checked": true
+    },
+    {
+      "problem": "D",
+      "case": "star",
+      "seconds": 0.238,
+      "input_sha256": "f62767f957cfc3077a1d0e5c5760da8d4ab07b1b737f0ecdfba05af22ad9e18d",
+      "output_sha256": "bbc4f28e5f9e5020b3a4eb2ca9edd8fed096e73e4a1b803eecb1bd793eb08a24",
+      "checked": true
+    },
+    {
+      "problem": "E",
+      "case": "identity",
+      "seconds": 1.1902,
+      "input_sha256": "49f5e3210e7ff8c63f6873f7f8f9959939e0578492ce9353c3b16822308d20c3",
+      "output_sha256": "cb660e6e798ce2c80a928dd4c6f665da4a641599794fd3fe8a7a545a9127cfd9",
+      "checked": false,
+      "small_window_checks": 250036
+    },
+    {
+      "problem": "E",
+      "case": "reverse",
+      "seconds": 1.0876,
+      "input_sha256": "5d8a068dc73ab3bff4265a118f4a58f138aa3073ec18f366ca2f3c52e91651a8",
+      "output_sha256": "6db29d375cf7b0bdc68b108b8d53efe876ddeee7799cc5f79051339bec7eb98d",
+      "checked": false,
+      "small_window_checks": 250036
+    },
+    {
+      "problem": "E",
+      "case": "random",
+      "seconds": 0.6242,
+      "input_sha256": "27f66804fd6f0dcb8d4379ae50cf09b83b053ab596ada6f1edc9f5d5b5788de1",
+      "output_sha256": "42c6aff2b7b8a83a40c6d4d26eae4008de1326b12c02dea87d5c7b04d60eb909",
+      "checked": false,
+      "small_window_checks": 250036
+    },
+    {
+      "problem": "E",
+      "case": "odd-even",
+      "seconds": 1.0767,
+      "input_sha256": "4456ae821d6d7f68512342c6e4c35871a268ea0e79dbd30cc64a6b8144d2192e",
+      "output_sha256": "182bec33038e8940eb3accc3569c16335c0c62ca82bccd6b740bca78c5a5cd86",
+      "checked": false,
+      "small_window_checks": 250036
+    }
+  ],
+  "max_child_rss_bytes": 112427008
+}

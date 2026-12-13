@@ -1,0 +1,19 @@
+{
+  "seed": 20261213,
+  "cases": {
+    "A": 323,
+    "B": 898,
+    "C": 353,
+    "D": 1001,
+    "E": 1583
+  },
+  "c_queries": 70314,
+  "source_sha256": {
+    "A": "d72a195379549c9fe9e1fd052de624172d843cda97c43e292434fbfb75529289",
+    "B": "723c9c11b8e68320dd48bfd5f29f99d7849cbc8af8f06dcf405bad47989ba62c",
+    "C": "3c68297cb714b5d62581d44e0125ea6f717a1a7042474e599822d8a4e0b96e04",
+    "D": "6686bca5db5028fc80cc63c3581790755afdd57be3f0a515b5e37448aa24f824",
+    "E": "1a0e80fd9d1bc3e8ee6cc4aa20fe6f9c378342f60d29b75f7b7260b4841df77a"
+  },
+  "online_status": "unavailable; no online submission or AC claimed"
+}

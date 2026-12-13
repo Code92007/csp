@@ -1,0 +1,25 @@
+{
+  "seed": 20261215,
+  "runs": [
+    {
+      "case": "identity",
+      "n": 4000,
+      "queries": 15000
+    },
+    {
+      "case": "reverse",
+      "n": 4000,
+      "queries": 15000
+    },
+    {
+      "case": "random",
+      "n": 4000,
+      "queries": 15000
+    },
+    {
+      "case": "odd-even",
+      "n": 4000,
+      "queries": 15000
+    }
+  ]
+}

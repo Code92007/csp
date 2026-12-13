@@ -179,3 +179,7 @@
 | 201312 | C | 最大的矩形 | [原题（可提交）](https://oj.shumeng.tech/p/CSP201312C) | [存档](https://pcs2.roj.ac.cn/problems/shumeng/CSP201312C/) |
 | 201312 | D | 有趣的数 | [原题（可提交）](https://oj.shumeng.tech/p/CSP201312D) | [存档](https://pcs2.roj.ac.cn/problems/shumeng/CSP201312D/) |
 | 201312 | E | I’m stuck! | [原题（可提交）](https://oj.shumeng.tech/p/CSP201312E) | [存档](https://pcs2.roj.ac.cn/problems/shumeng/CSP201312E/) |
+
+## 202612（第 44 次认证）
+
+依据用户提供的 `CSP44-statement.pdf` 整理，共 19 页；讲解与代码独立编写。已核对页面原图、全部可见样例和范围。E 提到的外部样例 2–7 未随 PDF 提供。ShumengOJ 暂无本场题目，当前五题均只标注本地自测，详见 [验证记录](../tests/202612/VALIDATION.md)。
