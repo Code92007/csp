@@ -2,9 +2,9 @@
 
 ## 2026-12-14 · 第 44 次 CSP 认证
 
-[202612 五题](../202612/README.md)均在曙梦 OJ 获得 100 分 Accepted。已逐题核对提交源码，D 的记录对应递归版。详见[验证记录](../tests/202612/VALIDATION.md)。
+202612 的五道题均在曙梦 OJ 获得 100 分 Accepted，D 题的递归版与非递归版均获满分。六份提交的源码已逐一核对。[202612 五题题解](../202612/README.md) · [验证记录](../tests/202612/VALIDATION.md)
 
-[A 四分位数](https://oj.shumeng.tech/record/6b1e9481c781d26ea886b11f) · [B 来电排班](https://oj.shumeng.tech/record/6b1f9dbf6c778bf1252005e2) · [C 浮点解析](https://oj.shumeng.tech/record/6b1f9ddd6c778bf12520063d) · [D 星际虫洞](https://oj.shumeng.tech/record/6b1f9dfd6c778bf125200709) · [E 最小公倍数](https://oj.shumeng.tech/record/6b1f9e486c778bf12520079f)
+[A 四分位数](https://oj.shumeng.tech/record/6b1e9481c781d26ea886b11f) · [B 来电排班](https://oj.shumeng.tech/record/6b1f9dbf6c778bf1252005e2) · [C 浮点解析](https://oj.shumeng.tech/record/6b1f9ddd6c778bf12520063d) · [D 递归版](https://oj.shumeng.tech/record/6b1f9dfd6c778bf125200709) · [D2 非递归版](https://oj.shumeng.tech/record/6b1fa14c6c778bf125200a5d) · [E 最小公倍数](https://oj.shumeng.tech/record/6b1f9e486c778bf12520079f)
 
 ## 历史批次
 

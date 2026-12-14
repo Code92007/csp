@@ -14,7 +14,7 @@ problems: [{"id": "A", "title": "四分位数", "tags": ["模拟", "中位数", 
 
 本场为 2026 年 12 月 13 日第 44 次 CSP 认证。题意依据用户提供的 `CSP44-statement.pdf` 整理，讲解和代码独立编写。
 
-**A–E 五题均在曙梦 OJ 获得 100 分 Accepted。** 已逐一核对源码，五份提交均与本文代码一致。D 题通过的是递归版。查看提交详情需登录曙梦 OJ。
+**A–E 五题均在曙梦 OJ 获得 100 分 Accepted，D 题两个版本均获满分。** 六份提交的源码已逐一核对。查看提交详情需登录曙梦 OJ。
 
 <a id="problem-a"></a>
 
@@ -309,7 +309,7 @@ int main(){
 
 本版验证：两版均通过 C++17 编译、PDF 样例、1,000 组独立对拍及百万点构造；递归版预留 128 MiB 栈。
 
-[曙梦 OJ 题面](https://oj.shumeng.tech/p/CSP202612D) · [递归版 100 分 Accepted](https://oj.shumeng.tech/record/6b1f9dfd6c778bf125200709)（C++20/O2）
+两个版本均使用 C++20/O2 提交。[曙梦 OJ 题面](https://oj.shumeng.tech/p/CSP202612D) · [递归版 100 分 Accepted](https://oj.shumeng.tech/record/6b1f9dfd6c778bf125200709) · [非递归版 100 分 Accepted](https://oj.shumeng.tech/record/6b1fa14c6c778bf125200a5d)
 
 ### 题意
 
