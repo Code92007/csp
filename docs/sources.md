@@ -182,4 +182,8 @@
 
 ## 202612（第 44 次认证）
 
-依据用户提供的 `CSP44-statement.pdf` 整理，共 19 页；讲解与代码独立编写。已核对页面原图、全部可见样例和范围。E 提到的外部样例 2–7 未随 PDF 提供。ShumengOJ 暂无本场题目，当前五题均只标注本地自测，详见 [验证记录](../tests/202612/VALIDATION.md)。
+依据用户提供的 `CSP44-statement.pdf` 整理，共 19 页；讲解与代码独立编写。已核对页面原图、全部可见样例和范围。E 提到的外部样例 2–7 未随 PDF 提供。
+
+曙梦 OJ 已收录本场五题，均有[满分提交记录](../tests/202612/VALIDATION.md)。
+
+[A 四分位数](https://oj.shumeng.tech/p/CSP202612A) · [B 来电排班](https://oj.shumeng.tech/p/CSP202612B) · [C 浮点解析](https://oj.shumeng.tech/p/CSP202612C) · [D 星际虫洞](https://oj.shumeng.tech/p/CSP202612D) · [E 最小公倍数](https://oj.shumeng.tech/p/CSP202612E)

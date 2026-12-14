@@ -6,7 +6,7 @@ date: "2026-12-13"
 updated: "2026-12-14"
 tags: ["CSP", "模拟", "中位数", "线性插值", "前缀和", "二分答案", "调和级数", "字符串", "位运算", "精度", "树", "并查集", "可撤销并查集", "离线", "数论", "单调栈", "有序集合", "线段树", "历史和"]
 status: "published"
-problems: [{"id": "A", "title": "四分位数", "tags": ["模拟", "中位数", "线性插值"], "status": "implemented", "code": "A.cpp", "anchor": "problem-a", "validation": "ShumengOJ 暂无本场题目；已本地自测，尚无在线评测记录。", "sources": [], "oj": {"status": "unavailable", "observed_at": "2026-12-13", "note": "用户确认 ShumengOJ 暂无本场题目；未提交，未宣称在线 AC。"}}, {"id": "B", "title": "来电排班", "tags": ["前缀和", "二分答案", "调和级数"], "status": "implemented", "code": "B.cpp", "anchor": "problem-b", "validation": "ShumengOJ 暂无本场题目；已本地自测，尚无在线评测记录。", "sources": [], "oj": {"status": "unavailable", "observed_at": "2026-12-13", "note": "用户确认 ShumengOJ 暂无本场题目；未提交，未宣称在线 AC。"}}, {"id": "C", "title": "浮点解析", "tags": ["字符串", "位运算", "模拟", "精度"], "status": "implemented", "code": "C.cpp", "anchor": "problem-c", "validation": "ShumengOJ 暂无本场题目；已本地自测，尚无在线评测记录。", "sources": [], "oj": {"status": "unavailable", "observed_at": "2026-12-13", "note": "用户确认 ShumengOJ 暂无本场题目；未提交，未宣称在线 AC。"}}, {"id": "D", "title": "星际虫洞", "tags": ["树", "并查集", "可撤销并查集", "离线"], "status": "implemented", "code": "D.cpp", "anchor": "problem-d", "validation": "递归版与非递归版均已本地验证；递归版百万点长链测试预留 128 MiB 调用栈；ShumengOJ 暂无本场题目。", "sources": [], "oj": {"status": "unavailable", "observed_at": "2026-12-13", "note": "用户确认 ShumengOJ 暂无本场题目；未提交，未宣称在线 AC。"}}, {"id": "E", "title": "最小公倍数", "tags": ["数论", "单调栈", "有序集合", "线段树", "历史和", "离线"], "status": "implemented", "code": "E.cpp", "anchor": "problem-e", "validation": "ShumengOJ 暂无本场题目；已本地自测，尚无在线评测记录。", "sources": [], "oj": {"status": "unavailable", "observed_at": "2026-12-13", "note": "用户确认 ShumengOJ 暂无本场题目；未提交，未宣称在线 AC。"}}]
+problems: [{"id": "A", "title": "四分位数", "tags": ["模拟", "中位数", "线性插值"], "status": "implemented", "code": "A.cpp", "anchor": "problem-a", "validation": "曙梦 OJ 100 分 Accepted（C++20/O2），提交源码与本文一致。", "sources": [{"label": "曙梦 OJ 题面", "url": "https://oj.shumeng.tech/p/CSP202612A"}], "oj": {"key": "202612A", "record": "https://oj.shumeng.tech/record/6b1e9481c781d26ea886b11f", "posted_at": "2026-12-13T20:50:09+08:00", "score": 100, "verdict": "Accepted", "source_sha256": "d72a195379549c9fe9e1fd052de624172d843cda97c43e292434fbfb75529289", "source_file": "202612/A.cpp", "submission_actor": "user", "source_verification": "exact visible record source compared with current file", "status": "accepted", "language": "C++20/O2", "language_id": "cc.cc20o2", "platform": "shumeng", "observed_at": "2026-12-14"}}, {"id": "B", "title": "来电排班", "tags": ["前缀和", "二分答案", "调和级数"], "status": "implemented", "code": "B.cpp", "anchor": "problem-b", "validation": "曙梦 OJ 100 分 Accepted（C++20/O2），提交源码与本文一致。", "sources": [{"label": "曙梦 OJ 题面", "url": "https://oj.shumeng.tech/p/CSP202612B"}], "oj": {"key": "202612B", "record": "https://oj.shumeng.tech/record/6b1f9dbf6c778bf1252005e2", "posted_at": "2026-12-14T15:41:51+08:00", "score": 100, "verdict": "Accepted", "source_sha256": "9a67ea15a6f8e7436956180d67a6f5e7bc6ae0514c98784208819b0d504fefa9", "source_file": "202612/B.cpp", "submission_actor": "user", "source_verification": "exact visible record source compared with current file", "status": "accepted", "language": "C++20/O2", "language_id": "cc.cc20o2", "platform": "shumeng", "observed_at": "2026-12-14"}}, {"id": "C", "title": "浮点解析", "tags": ["字符串", "位运算", "模拟", "精度"], "status": "implemented", "code": "C.cpp", "anchor": "problem-c", "validation": "曙梦 OJ 100 分 Accepted（C++20/O2），提交源码与本文一致。", "sources": [{"label": "曙梦 OJ 题面", "url": "https://oj.shumeng.tech/p/CSP202612C"}], "oj": {"key": "202612C", "record": "https://oj.shumeng.tech/record/6b1f9ddd6c778bf12520063d", "posted_at": "2026-12-14T15:42:21+08:00", "score": 100, "verdict": "Accepted", "source_sha256": "3c68297cb714b5d62581d44e0125ea6f717a1a7042474e599822d8a4e0b96e04", "source_file": "202612/C.cpp", "submission_actor": "user", "source_verification": "exact visible record source compared with current file", "status": "accepted", "language": "C++20/O2", "language_id": "cc.cc20o2", "platform": "shumeng", "observed_at": "2026-12-14"}}, {"id": "D", "title": "星际虫洞", "tags": ["树", "并查集", "可撤销并查集", "离线"], "status": "implemented", "code": "D.cpp", "anchor": "problem-d", "validation": "递归版在曙梦 OJ 获得 100 分 Accepted（C++20/O2），提交源码与本文一致。", "sources": [{"label": "曙梦 OJ 题面", "url": "https://oj.shumeng.tech/p/CSP202612D"}], "oj": {"key": "202612D", "record": "https://oj.shumeng.tech/record/6b1f9dfd6c778bf125200709", "posted_at": "2026-12-14T15:42:53+08:00", "score": 100, "verdict": "Accepted", "source_sha256": "417395eca159327ee46a5ab123e1b7da264cf6258f4ffac514faee53db150c96", "source_file": "202612/D.cpp", "submission_actor": "user", "source_verification": "exact visible record source compared with current file", "status": "accepted", "language": "C++20/O2", "language_id": "cc.cc20o2", "platform": "shumeng", "observed_at": "2026-12-14"}}, {"id": "E", "title": "最小公倍数", "tags": ["数论", "单调栈", "有序集合", "线段树", "历史和", "离线"], "status": "implemented", "code": "E.cpp", "anchor": "problem-e", "validation": "曙梦 OJ 100 分 Accepted（C++20/O2），提交源码与本文一致。", "sources": [{"label": "曙梦 OJ 题面", "url": "https://oj.shumeng.tech/p/CSP202612E"}], "oj": {"key": "202612E", "record": "https://oj.shumeng.tech/record/6b1f9e486c778bf12520079f", "posted_at": "2026-12-14T15:44:08+08:00", "score": 100, "verdict": "Accepted", "source_sha256": "1a0e80fd9d1bc3e8ee6cc4aa20fe6f9c378342f60d29b75f7b7260b4841df77a", "source_file": "202612/E.cpp", "submission_actor": "user", "source_verification": "exact visible record source compared with current file", "status": "accepted", "language": "C++20/O2", "language_id": "cc.cc20o2", "platform": "shumeng", "observed_at": "2026-12-14"}}]
 ---
 # CSP 202612 五题题解
 
@@ -14,7 +14,7 @@ problems: [{"id": "A", "title": "四分位数", "tags": ["模拟", "中位数", 
 
 本场为 2026 年 12 月 13 日第 44 次 CSP 认证。题意依据用户提供的 `CSP44-statement.pdf` 整理，讲解和代码独立编写。
 
-**评测状态：ShumengOJ（曙梦 OJ）暂无本场题目。五题已通过本地自测，尚无在线评测记录。**
+**A–E 五题均在曙梦 OJ 获得 100 分 Accepted。** 已逐一核对源码，五份提交均与本文代码一致。D 题通过的是递归版。查看提交详情需登录曙梦 OJ。
 
 <a id="problem-a"></a>
 
@@ -24,7 +24,7 @@ problems: [{"id": "A", "title": "四分位数", "tags": ["模拟", "中位数", 
 
 本版验证：已通过 C++17 编译、3 个 PDF 样例和 320 组精确有理数基准对拍。
 
-在线评测：ShumengOJ 暂无本场题目，尚无在线评测记录。
+[曙梦 OJ 题面](https://oj.shumeng.tech/p/CSP202612A) · [100 分 Accepted](https://oj.shumeng.tech/record/6b1e9481c781d26ea886b11f)（C++20/O2）
 
 ### 题意
 
@@ -100,7 +100,7 @@ int main(){
 
 本版验证：已通过 C++17 编译、PDF 样例、1,792 组穷举、220 组随机对拍及四组 20 万长度边界检查。
 
-在线评测：ShumengOJ 暂无本场题目，尚无在线评测记录。
+[曙梦 OJ 题面](https://oj.shumeng.tech/p/CSP202612B) · [100 分 Accepted](https://oj.shumeng.tech/record/6b1f9dbf6c778bf1252005e2)（C++20/O2）
 
 ### 题意
 
@@ -190,7 +190,7 @@ int main(){
 
 本版验证：已通过 C++17 编译、PDF 样例和 70,314 组整数有理数基准校验，覆盖全部 65,536 种编码、指数边界、舍入进位及最长输入。
 
-在线评测：ShumengOJ 暂无本场题目，尚无在线评测记录。
+[曙梦 OJ 题面](https://oj.shumeng.tech/p/CSP202612C) · [100 分 Accepted](https://oj.shumeng.tech/record/6b1f9ddd6c778bf12520063d)（C++20/O2）
 
 ### 题意
 
@@ -309,7 +309,7 @@ int main(){
 
 本版验证：两版均通过 C++17 编译、PDF 样例、1,000 组独立对拍及百万点构造；递归版预留 128 MiB 栈。
 
-在线评测：ShumengOJ 暂无本场题目，尚无在线评测记录。
+[曙梦 OJ 题面](https://oj.shumeng.tech/p/CSP202612D) · [递归版 100 分 Accepted](https://oj.shumeng.tech/record/6b1f9dfd6c778bf125200709)（C++20/O2）
 
 ### 题意
 
@@ -488,7 +488,7 @@ int main(){
 
 本版验证：已通过 C++17 编译、PDF 样例、小排列穷举与随机对拍，以及四组 4,000 元素的独立全数对基准和 20 万元素压力检查。
 
-在线评测：ShumengOJ 暂无本场题目，尚无在线评测记录。
+[曙梦 OJ 题面](https://oj.shumeng.tech/p/CSP202612E) · [100 分 Accepted](https://oj.shumeng.tech/record/6b1f9e486c778bf12520079f)（C++20/O2）
 
 ### 题意
 

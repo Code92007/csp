@@ -26,6 +26,6 @@ n=200000
 cases=[('zero','0'*n,0,n*(n+1)//2),('one-all','1'*n,n,n*(n+1)//2),('one-none','1'*n,0,0),('first-call','1'+'0'*(n-1),0,0)]
 for name,a,k,w in cases:
  elapsed=check(f'{n} {k}\n{a}\n',w,'stress');large.append({'case':name,'n':n,'seconds':round(elapsed,4),'answer':w})
-r={'seed':20261214,'counts':counts,'source_sha256':hashlib.sha256((ROOT/'202612/B.cpp').read_bytes()).hexdigest(),'large_runs':large,'online_status':'unavailable; local validation only'}
+r={'seed':20261214,'counts':counts,'source_sha256':hashlib.sha256((ROOT/'202612/B.cpp').read_bytes()).hexdigest(),'large_runs':large,'online_status':'not_submitted_by_validator'}
 (ROOT/'tests/202612/b-binary-style-report.json').write_text(json.dumps(r,indent=2)+'\n')
 print(json.dumps(r,indent=2))

@@ -1,5 +1,13 @@
 # 曙梦 OJ 提交与核验记录
 
+## 2026-12-14 · 第 44 次 CSP 认证
+
+[202612 五题](../202612/README.md)均在曙梦 OJ 获得 100 分 Accepted。已逐题核对提交源码，D 的记录对应递归版。详见[验证记录](../tests/202612/VALIDATION.md)。
+
+[A 四分位数](https://oj.shumeng.tech/record/6b1e9481c781d26ea886b11f) · [B 来电排班](https://oj.shumeng.tech/record/6b1f9dbf6c778bf1252005e2) · [C 浮点解析](https://oj.shumeng.tech/record/6b1f9ddd6c778bf12520063d) · [D 星际虫洞](https://oj.shumeng.tech/record/6b1f9dfd6c778bf125200709) · [E 最小公倍数](https://oj.shumeng.tech/record/6b1f9e486c778bf12520079f)
+
+## 历史批次
+
 2026-12-07 更新：新增三场 15 题与 4 道加强版全部 100 分 Accepted，另核验 202109 A、B、E 的用户提交。详见 [本轮验证与真实记录](../tests/20261207/VALIDATION.md)。下方保留历史批次。
 
 截至 2026-10-26，工程 160 题中 152 题可查看；另 8 题登录后提示无权查看隐藏题目。

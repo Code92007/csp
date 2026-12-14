@@ -1,8 +1,24 @@
-# CSP 202612 本地验证记录
+# CSP 202612 验证记录
 
-验证日期：2026-12-13（Asia/Shanghai）。题面为用户提供的 `CSP44-statement.pdf`，共 19 页；认证时间为当天 13:30–17:30。题意、输入拼写、数值范围和可见样例均与 PDF 页面原图核对。PDF 的文字提取结果会改变部分大小写，页面原图中的 `NAN`、十六进制大写字母及 `A/B` 虫洞类型已逐一核准，代码同时兼容对应的小写形式。
+## 曙梦 OJ 满分提交
 
-**ShumengOJ（曙梦 OJ）暂未提供本场题目。五题均已本地自测，未进行在线提交，也没有在线 Accepted 或 100 分记录。**
+2026 年 12 月 14 日，逐一核对了 [Yzm007](https://oj.shumeng.tech/user/6714) 的五条提交。五题均使用 C++20/O2，提交源码的 SHA-256 均与仓库中对应的 CPP 文件一致。下表采用北京时间，点击题名可查看题面，登录曙梦 OJ 后可查看提交详情。
+
+| 题目 | 提交时间 | 评测记录 | 源码 SHA-256 |
+|---|---|---|---|
+| [A 四分位数](https://oj.shumeng.tech/p/CSP202612A) | 2026-12-13 20:50:09 | [100 分 Accepted](https://oj.shumeng.tech/record/6b1e9481c781d26ea886b11f) | `d72a195379549c9fe9e1fd052de624172d843cda97c43e292434fbfb75529289` |
+| [B 来电排班](https://oj.shumeng.tech/p/CSP202612B) | 2026-12-14 15:41:51 | [100 分 Accepted](https://oj.shumeng.tech/record/6b1f9dbf6c778bf1252005e2) | `9a67ea15a6f8e7436956180d67a6f5e7bc6ae0514c98784208819b0d504fefa9` |
+| [C 浮点解析](https://oj.shumeng.tech/p/CSP202612C) | 2026-12-14 15:42:21 | [100 分 Accepted](https://oj.shumeng.tech/record/6b1f9ddd6c778bf12520063d) | `3c68297cb714b5d62581d44e0125ea6f717a1a7042474e599822d8a4e0b96e04` |
+| [D 星际虫洞](https://oj.shumeng.tech/p/CSP202612D) | 2026-12-14 15:42:53 | [100 分 Accepted](https://oj.shumeng.tech/record/6b1f9dfd6c778bf125200709) | `417395eca159327ee46a5ab123e1b7da264cf6258f4ffac514faee53db150c96` |
+| [E 最小公倍数](https://oj.shumeng.tech/p/CSP202612E) | 2026-12-14 15:44:08 | [100 分 Accepted](https://oj.shumeng.tech/record/6b1f9e486c778bf12520079f) | `1a0e80fd9d1bc3e8ee6cc4aa20fe6f9c378342f60d29b75f7b7260b4841df77a` |
+
+D 的满分记录对应递归版 `D.cpp`。[非递归版](../../202612/D2.md)单独保留本地验证结果。曙梦 OJ 使用民间评测数据，成绩仅适用于该平台。
+
+## 本地验证
+
+本地验证始于 2026 年 12 月 13 日。题面为用户提供的 `CSP44-statement.pdf`，共 19 页；认证时间为当天 13:30–17:30。题意、输入拼写、数值范围和可见样例均与 PDF 页面原图核对。PDF 的文字提取结果会改变部分大小写，页面原图中的 `NAN`、十六进制大写字母及 `A/B` 虫洞类型已逐一核准，代码同时兼容对应的小写形式。
+
+下方原始测试报告中的 `unavailable` 记录了当时的核验进度。当前在线评测结果见上表。
 
 ## 样例与独立对拍
 

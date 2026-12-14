@@ -158,6 +158,6 @@ for z in range(700):
 for n in [50,80,120]:
  for a in [list(range(1,n+1)),list(range(n,0,-1)),list(range(1,n+1,2))+list(range(2,n+1,2))]:teste(a)
 print('E passed',flush=True)
-report={'seed':20261213,'cases':counts,'c_queries':len(pairs),'source_sha256':{c:hashlib.sha256((ROOT/f'202612/{c}.cpp').read_bytes()).hexdigest() for c in counts},'online_status':'unavailable; no online submission or AC claimed'}
+report={'seed':20261213,'cases':counts,'c_queries':len(pairs),'source_sha256':{c:hashlib.sha256((ROOT/f'202612/{c}.cpp').read_bytes()).hexdigest() for c in counts},'online_status':'not_submitted_by_validator'}
 (ROOT/'tests/202612/report.json').write_text(json.dumps(report,indent=2)+'\n')
 print(json.dumps(report,indent=2))
